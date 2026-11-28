@@ -135859,7 +135859,7 @@
     "source_url": "https://x.com/masonltompkins/status/2125679977484210361",
     "created_at": "2026-11-25",
     "added_at": "2026-11-25",
-    "summary": "masonltompkins posts \"I love open source software so much.\" and says that when they downloaded the Premiere Pro clone from @get_artcraft, \"if I expected to use it the same, I'd be disappointed.\" They add \"But I'm using @omarchy with a $20 @claudeai sub that never hits its limit with Opus 5.5. We can fix everything!\" They describe loading footage into a project, using \"a skill from an interview about how I edit videos from a decade of doing it\", and say \"It edits for me.\" They write \"So I started with a broken clone.\" and \"Now I have an agent-enabled editor, or maybe a coworker whose computer I can touch, idk!\" They describe pressing M twice to add a marker with a revision note and pressing \"SUPER + ~\" to ask the agent to fix it (\"had to build in the bridge between agent -> app\"), say graphics are made with Hyperframes and sound effects come from open libraries, and say \"It even made its own synth\" for background music \"without ever touching a DAW.\" They end \"I'm both in awe that my career of 10 years has been replaced, and joyous for how easy it is to do now.\" The post is text-only."
+    "summary": "masonltompkins posts \"I love open source software so much.\" and says that when they downloaded the Premiere Pro clone from @get_artcraft, \"if I expected to use it the same, I'd be disappointed.\" They add \"But I'm using @omarchy with a $20 @claudeai sub that never hits its limit with Opus 5.5. We can fix everything!\" They describe loading footage into a project, using \"a skill from an interview about how I edit videos from a decade of doing it\", and say \"It edits for me.\" They write \"So I started with a broken clone.\" and \"Now I have an agent-enabled editor, or maybe a coworker whose computer I can touch, idk!\" They describe pressing M twice to add a marker with a revision note and pressing \"SUPER + ~\" to ask the agent to fix it (\"had to build in the bridge between agent -> app\"), say \"GFX are made with Hyperframes. Less editable, but fast and usually pretty good on a good model.\" and \"SFX come from open libraries.\", and say \"It even made its own synth\" for background music \"without ever touching a DAW.\" They end \"I'm both in awe that my career of 10 years has been replaced, and joyous for how easy it is to do now.\" The post is text-only."
   },
   {
     "device": null,
@@ -135879,7 +135879,7 @@
     "image_hosted": true,
     "id": "aomrnd-gta-6-running-on-omarchy-5-fps-nightmare-edition",
     "kind": "other",
-    "title": "aomrnd: Shows a \"GTA 6 running on Linux\" Joke Clip on Omarchy \"at an astounding 5 fps\", Calling It \"Nightmare Edition\"",
+    "title": "aomrnd: Shows \"GTA 6 running on Linux\" in a Video on Omarchy \"at an astounding 5 fps\", Calling It \"Nightmare Edition\"",
     "author": "aomrnd",
     "author_url": "https://x.com/aomrnd",
     "source_url": "https://x.com/aomrnd/status/2125694931578884367",
@@ -135931,7 +135931,7 @@
     "image_hosted": true,
     "id": "omarchystore-artemis-theme-of-the-day-steve-lohmeyer",
     "kind": "theme",
-    "title": "omarchystore: Shows Artemis by steve-lohmeyer as the Omarchy Store \"THEME OF THE DAY\"",
+    "title": "omarchystore: Shares Artemis by steve-lohmeyer as the Omarchy Store \"THEME OF THE DAY\"",
     "author": "omarchystore",
     "author_url": "https://x.com/omarchystore",
     "source_url": "https://x.com/omarchystore/status/2125713195512000740",
@@ -135957,13 +135957,13 @@
     "image_hosted": true,
     "id": "yamzeight-jade-horse-theme-new-background-intro",
     "kind": "theme",
-    "title": "yamzeight: Shows a New Background Intro for Their Jade Horse Theme",
+    "title": "yamzeight: Shows a New Background Intro for the Jade Horse Theme",
     "author": "yamzeight",
     "author_url": "https://x.com/yamzeight",
     "source_url": "https://x.com/yamzeight/status/2125718329096843435",
     "created_at": "2026-11-25",
     "added_at": "2026-11-25",
-    "summary": "yamzeight posts \"New background intro for jade horse theme\" with a screen-recorded video. The hosted image, the opening frame, shows an Omarchy desktop with workspace numbers 1 to 5 in the top bar and a background picker with a selected green ink-painting card of misty mountains, waterfalls, pine trees, a pale full moon and two horses on a cliff, beside narrower cards to the right including a pale horse. Later frames zoom into the same green mountain scene as the desktop background and close in on the two dark horses walking across the grassy cliff top."
+    "summary": "yamzeight posts \"New background intro for jade horse theme\" with a screen-recorded video. The hosted image, the opening frame, shows an Omarchy desktop with a highlighted square followed by workspace numbers 2 to 5 in the top bar and a background picker with a selected green ink-painting card of misty mountains, waterfalls, pine trees, a pale full moon and two horses on a cliff, beside narrower cards to the right including a pale horse. Later frames zoom into the same green mountain scene as the desktop background and close in on the two dark horses walking across the grassy cliff top."
   },
   {
     "device": null,
@@ -135990,7 +135990,7 @@
     "source_url": "https://x.com/xltheg/status/2125720915371532566",
     "created_at": "2026-11-25",
     "added_at": "2026-11-25",
-    "summary": "xltheg posts \"⚡️ day 83/207 · missed days: 1\" and says \"i put Omarchy on my old gaming pc and what the hell, it just simply works and it's so smooth\". They explain \"it has an RTX 3070 inside and i wanted to run small models on it for my master's thesis\" with Ollama, that they \"didn't want to do that on Windows, so i made a partition on the second SSD and installed Omarchy there as a second boot option\", and that setup \"took about two hours\", including \"all my accounts, all my agents, connecting Hermes, syncing with Syncthing, Tailscale, all of that\". They add \"now i'm really wondering if i still need Windows at all\", ask \"mac, linux or Windows for your daily work?\" and list their follower and revenue goals and scoreboard. The hosted image is a selfie of a bearded man in glasses and a dark zip sweater at a desk, with a monitor on a wooden stand showing dark terminal panes with a purple border, a mechanical keyboard and a speaker, in front of a red brick wall with wood paneling."
+    "summary": "xltheg posts \"⚡️ day 83/207 · missed days: 1\" and says \"i put Omarchy on my old gaming pc and what the hell, it just simply works and it's so smooth\". They explain \"it has an RTX 3070 inside and i wanted to run small models on it for my master's thesis\" with Ollama, that they \"didn't want to do that on Windows, so i made a partition on the second SSD and installed Omarchy there as a second boot option\", and that setup \"took about two hours\", including \"all my accounts, all my agents, connecting Hermes, syncing with Syncthing, Tailscale, all of that\". They add \"now i'm really wondering if i still need Windows at all\", \"probably for gaming, especially if GTA 6 ever comes out for pc\" and \"besides that it's better in every regard, especially when you work AI-native with a lot of agentic tools\", ask \"mac, linux or Windows for your daily work?\" and list their follower and revenue goals and scoreboard. The hosted image is a selfie of a bearded man in glasses and a dark zip sweater at a desk, with a monitor on a wooden stand showing dark terminal panes with a purple border, a mechanical keyboard and a speaker, in front of a red brick wall with wood paneling."
   },
   {
     "device": null,
@@ -136117,7 +136117,7 @@
     "image_hosted": true,
     "id": "tonirmcardoso-m1-max-mac-studio-5120x2160-now-100hz",
     "kind": "hardware",
-    "title": "ToniRMCardoso: Gets Native Omarchy on Their M1 Max Mac Studio to 100Hz at 5120x2160",
+    "title": "ToniRMCardoso: Reports 100Hz at 5120x2160 in a Follow-Up Reply to Their M1 Max Mac Studio Running Native Omarchy at 5120×2160, 60 Hz Over One Thunderbolt Cable to an LG 40U990A",
     "author": "ToniRMCardoso",
     "author_url": "https://x.com/ToniRMCardoso",
     "source_url": "https://x.com/ToniRMCardoso/status/2125729476583567513",
@@ -136176,7 +136176,7 @@
     "source_url": "https://x.com/john_lam/status/2125732287979589678",
     "created_at": "2026-11-25",
     "added_at": "2026-11-25",
-    "summary": "john_lam replies to GeoffreyHuntley \"i just repurposed mine last night - i did surgery to replace the aio cooler with a new one to avoid catastrophic failure in the future. this is from 2021 w/only 64gb and a tr 1950 but hey that works for me. no fancy proxmox yet though. just an install of omarchy.\" The hosted image is a photo through a glass side panel of a PC with an \"X399\" board, RGB-lit memory sticks on both sides of a lit cooler block, braided white power cables, a red-ringed fan on the left, black fans on the right, and a \"GEFORCE RTX\" graphics card above an Elgato card."
+    "summary": "john_lam replies to a GeoffreyHuntley post saying \"my gaming pc from 2024 has 96gb of memory. realised is mostly unused these days so now it runs proxmox.\" with \"i just repurposed mine last night - i did surgery to replace the aio cooler with a new one to avoid catastrophic failure in the future. this is from 2021 w/only 64gb and a tr 1950 but hey that works for me. no fancy proxmox yet though. just an install of omarchy.\" The hosted image is a photo through a glass side panel of a PC with an \"X399\" board, RGB-lit memory sticks on both sides of a lit cooler block, braided white power cables, a red-ringed fan on the left, black fans on the right, and a \"GEFORCE RTX\" graphics card above an Elgato card."
   },
   {
     "device": null,
@@ -136308,7 +136308,7 @@
     "source_url": "https://x.com/OmarchyUpdates/status/2125741354760511608",
     "created_at": "2026-11-26",
     "added_at": "2026-11-26",
-    "summary": "OmarchyUpdates posts \"One game still keeping you on Windows? Ask your coding agent if it runs on 𝗢𝗺𝗮𝗿𝗰𝗵𝘆 before you switch. 🎮\" and explains \"thanks to Valve's Proton, tens of thousands of modern games play on Linux. Some big ones still don't run natively, and the 𝗢𝗺𝗮𝗿𝗰𝗵𝘆 manual names Fortnite.\" They give a prompt beginning \"I want to play [game] on this Omarchy machine. Check my graphics card and driver with read-only commands, and tell me if Steam is installed.\" and ending \"Don't install or change anything.\", then map answers to \"Super + Space → Install → Gaming → Steam\", \"Install → Gaming → Xbox Cloud Gaming or NVIDIA GeForce NOW\" or Moonlight streaming from a gaming PC, with the caveat \"your agent's Proton answer is only as good as what it finds. Check the game's own page too.\" In a same-thread reply they post \"Every gaming option, one page (4.5 manual):\" with a link. The hosted image is a promo card reading \"Copy-paste prompt · changes nothing\", \"Will Your Game Run?\", \"Ask your coding agent before you switch\" and \"On Omarchy?\" over a laptop with landscape tiles, beside a game controller, with \"OMARCHY\", \"Proton · Cloud · Stream\", \"@OmarchyUpdates\" and \"Super + Space › Install › Gaming\"."
+    "summary": "OmarchyUpdates posts \"One game still keeping you on Windows? Ask your coding agent if it runs on Omarchy before you switch. 🎮\" and explains \"thanks to Valve's Proton, tens of thousands of modern games play on Linux. Some big ones still don't run natively, and the Omarchy manual names Fortnite.\" They give a prompt beginning \"I want to play [game] on this Omarchy machine. Check my graphics card and driver with read-only commands, and tell me if Steam is installed.\" and ending \"Don't install or change anything.\", then map answers to \"Super + Space → Install → Gaming → Steam\", \"Install → Gaming → Xbox Cloud Gaming or NVIDIA GeForce NOW\" or Moonlight streaming from a gaming PC, with the caveat \"your agent's Proton answer is only as good as what it finds. Check the game's own page too.\" In a same-thread reply they post \"Every gaming option, one page (4.5 manual):\" with a link to the gaming page of the Omarchy 4.5.0 manual on GitHub. The hosted image is a promo card reading \"Copy-paste prompt · changes nothing\", \"Will Your Game Run?\", \"Ask your coding agent before you switch\" and \"On Omarchy?\" over a laptop with landscape tiles, beside a game controller, with \"OMARCHY\", \"Proton · Cloud · Stream\", \"@OmarchyUpdates\" and \"Super + Space › Install › Gaming\"."
   },
   {
     "device": null,
@@ -136334,7 +136334,7 @@
     "source_url": "https://x.com/MeetAlexAWhite/status/2125747866660483098",
     "created_at": "2026-11-26",
     "added_at": "2026-11-26",
-    "summary": "MeetAlexAWhite posts \"I HotSynced today's reading onto a Tungsten T3, from my Omarchy Linux desktop.\" and \"First project in Bitcradle. Thread:\". In the same thread they write \"Bitcradle. Palm OS hardware, still at work.\" and \"Feeds to Plucker is a J-Pilot conduit. You add RSS, Atom, or gemini:// Gemsub feeds, and a HotSync builds a Plucker document of today's articles, with a linked table of contents.\", say images are \"scaled to 160x160 and dithered to one bit with Floyd-Steinberg\", and add \"I wrote the program with OpenAI Codex, using the Astra model, as a coding assistant on the desktop.\" and \"I tested it with a Palm Tungsten T3 syncing from Omarchy Linux.\" Further replies link the Bitcradle site, the devalexwhite/jpilot-rss-plucker GitHub repo, described as a \"J-Pilot HotSync conduit that bundles today's RSS, Atom, and Gemsub feeds into an offline Plucker document for Palm OS.\", and a write-up titled \"Today’s feeds on a Tungsten T3\". The post is text-only."
+    "summary": "MeetAlexAWhite posts \"I HotSynced today's reading onto a Tungsten T3, from my Omarchy Linux desktop.\" and \"First project in Bitcradle. Thread:\". In the same thread they write \"Bitcradle. Palm OS hardware, still at work.\" and \"Feeds to Plucker is a J-Pilot conduit. You add RSS, Atom, or gemini:// Gemsub feeds, and a HotSync builds a Plucker document of today's articles, with a linked table of contents.\", say images are \"scaled to 160x160 and dithered to one bit with Floyd-Steinberg\", and add \"I wrote the program with OpenAI Codex, using the Astra model, as a coding assistant on the desktop. The conduit doesn't call a model at sync.\" and \"I tested it with a Palm Tungsten T3 syncing from Omarchy Linux.\" Further replies link the Bitcradle site, the devalexwhite/jpilot-rss-plucker GitHub repo, described as a \"J-Pilot HotSync conduit that bundles today's RSS, Atom, and Gemsub feeds into an offline Plucker document for Palm OS.\", and a write-up titled \"Today’s feeds on a Tungsten T3\". The post is text-only."
   },
   {
     "device": null,
