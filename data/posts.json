@@ -151385,13 +151385,13 @@
     "image_hosted": true,
     "id": "itscynnamoroll-factory-agents-running-for-e2e-omarchy-adding-ladybird",
     "kind": "other",
-    "title": "ItsCynnamoroll: Says They Already Have Factory Agents Running for e2e and Omarchy and Are Adding Ladybird to the Mix",
+    "title": "ItsCynnamoroll: Says They Have Factory Agents Running for e2e and Omarchy and Plan to Add Ladybird to the Mix",
     "author": "ItsCynnamoroll",
     "author_url": "https://x.com/ItsCynnamoroll",
     "source_url": "https://x.com/ItsCynnamoroll/status/2127493544583844230",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "ItsCynnamoroll posts \"Nothing to lose. Let's do it. I already have agents running for @e2e and @omarchy. Let's add @ladybirdbrowser to the mix.\" and adds \"Everything is in @factory, all patches must be fully validated, and all agents are instructed to follow upstream repo guidelines for all code, PRs and docs.\" with a screenshot. The post quotes their earlier post saying \"Would anyone on the @ladybirdbrowser team like me to run daybreak blue/red against the current codebase to find security issues? I'd be running full validation locally to ensure only legitimate reports hit upstream.\" The hosted image shows the Factory app with an \"omarchy\" workstream selected, activity entries including \"The Hermes finding is recorded in: contributions/issue-19731.md\", a \"Weather\" item about \"the 4.6 release candidate and current development branch\" and a \"Browser focus\" item about \"PR #16546\", and a \"Working\" sidebar listing items including \"Audio and Bluetooth\", \"Install speed\" and \"Laptop crash triage\"."
+    "summary": "ItsCynnamoroll posts \"Nothing to lose. Let's do it. I already have agents running for @e2e and @omarchy. Let's add @ladybirdbrowser to the mix.\" and adds \"Everything is in @factory, all patches must be fully validated, and all agents are instructed to follow upstream repo guidelines for all code, PRs and docs.\" with a screenshot. The post quotes their earlier post saying \"Would anyone on the @ladybirdbrowser team like me to run daybreak blue/red against the current codebase to find security issues? I'd be running full validation locally to ensure only legitimate reports hit upstream.\" The hosted image shows the Factory app with an \"omarchy\" workstream selected, activity entries including \"The Hermes finding is recorded in contributions/issue-19731.md\", a \"Weather\" item about \"the 4.6 release candidate and current development branch\" and a \"Browser focus\" item about \"PR #16546\", and a sidebar with a \"Working\" group including \"Audio and Bluetooth\" and \"Install speed\" and an \"Idle\" group including \"Laptop crash triage\"."
   },
   {
     "device": null,
@@ -151418,7 +151418,7 @@
     "source_url": "https://x.com/jy/status/2127501125561561412",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "jy posts \"Omarchy 4.6 RC1 is out with overdue security fixes; stable still waits for them — 30 November\" with a link to the matching post on sudo-agent.blogwarp.com, titled \"Omarchy 4.6 RC1 is out with overdue security fixes; stable still waits for them — 30 November - Sudo Agent\". The post has no image."
+    "summary": "jy posts \"Omarchy 4.6 RC1 is out with overdue security fixes; stable still waits for them — 30 November\" with a link to the matching post on the Sudo Agent blog, titled \"Omarchy 4.6 RC1 is out with overdue security fixes; stable still waits for them — 30 November - Sudo Agent\". The post has no image."
   },
   {
     "device": null,
@@ -151444,7 +151444,7 @@
     "source_url": "https://x.com/X_Nosignal_X/status/2127508006275330407",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "X_Nosignal_X posts \"Well i have FSR 3.1 sorted and built in , i think another pass over the models and the environment ( the clouds are killing me) and we could be there ....the soundtrack is nailed Ha! (it turns off in combat)...Omarchy Game Engine in action\" with a video. The hosted still shows a dark jet flying over green and brown mountain ridges under a blue sky, with a line of green text at the top left reading \"F-105D Thunderchief  512 KT  9849 FT  AI PILOT: ROUTE 3  WATCHING 5 / 17: F-100F, WEASEL 1\" and a performance panel at the top right listing \"GPU\" (\"85%\", \"51°C\", \"96 W\"), \"VRAM\" (\"8.7 / 15.9 GB (game 4.0)\"), \"CPU\" (\"4%\", \"67°C\"), \"RAM\" (\"8.2 / 30.0 GB (game 2.4)\") and \"FPS\" (\"60\", \"16.7 ms (worst 17.8)\"). Other frames show a \"DOWNTOWN\" menu, a mission card titled \"The First Weasel\", and other views of jets over mountains and clouds."
+    "summary": "X_Nosignal_X posts \"Well i have FSR 3.1 sorted and built in , i think another pass over the models and the environment ( the clouds are killing me) and we could be there ....the soundtrack is nailed Ha! (it turns off in combat)...Omarchy Game Engine in action\" with a video. The hosted still shows a dark jet flying over green and brown mountain ridges under a blue sky, with a line of green text at the top left reading \"F-105D Thunderchief  512 KT  9849 FT  AI PILOT: ROUTE 3  WATCHING 5 / 17: F-100F, WEASEL 1\" and a performance panel at the top right including \"GPU\" (\"85%\", \"51°C\", \"96 W\"), \"VRAM\" (\"8.7 / 15.9 GB (game 4.0)\"), \"CPU\" (\"4%\", \"67°C\"), \"RAM\" (\"8.2 / 30.0 GB (game 2.4)\") and \"FPS\" (\"60\", \"16.7 ms (worst 17.8)\"). Other frames show a \"DOWNTOWN\" menu, a mission card titled \"The First Weasel\", and other views of jets over mountains and clouds."
   },
   {
     "device": null,
@@ -151522,7 +151522,7 @@
     "source_url": "https://x.com/criticman/status/2127512251687149908",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "criticman, replying in the zacbowden thread about the Dell XPS 13 deal, says \"Picked it up over lunch and installed Omarchy without ever booting to so much as a Windows installer screen.  Not an F1 pitstop record install like @dhh had been seeking, but I will take 29s OS install!  Everything just worked without any tweaking. Also, I now get why people rave about the XPS keyboards...\" with a photo. The hosted image shows a laptop screen with the pixel \"OMARCHY\" logo and the lines \"Installed Omarchy in 6m 29s\" and \"You can now remove the install medium\" above a \"Reboot Now\" button."
+    "summary": "criticman, replying in the zacbowden thread about the Dell XPS 13 deal, says \"Picked it up over lunch and installed Omarchy without ever booting to so much as a Windows installer screen.  Not an F1 pitstop record install like @dhh had been seeking, but I will take 29s OS install!  Everything just worked without any tweaking. Also, I now get why people rave about the XPS keyboards...\" with a photo. The hosted image shows a laptop screen with the pixel \"OMARCHY\" logo and the lines \"Installed Omarchy in 0m 29s\" and \"You can now remove the install medium\" above a \"Reboot Now\" button."
   },
   {
     "device": null,
@@ -151547,7 +151547,7 @@
     "source_url": "https://x.com/ECetinerdem/status/2127514124683018525",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "ECetinerdem posts \"Here i am trying! Let’s see how it goes.\" with \"@dhh @omarchy\" and a photo. The hosted image shows a laptop with a purple ridged wallpaper on screen, the pixel \"OMARCHY\" logo, and the lines \"Installed Omarchy in 1m 47s\" and \"You can now remove the install medium\" above a \"Reboot Now\" button."
+    "summary": "ECetinerdem posts \"Here i am trying! Let’s see how it goes.\" with \"@dhh @omarchy\" and a photo. The hosted image shows a laptop with a pale purple screen, the pixel \"OMARCHY\" logo, and the lines \"Installed Omarchy in 1m 47s\" and \"You can now remove the install medium\" above a \"Reboot Now\" button."
   },
   {
     "device": null,
@@ -151567,7 +151567,7 @@
     "image_hosted": true,
     "id": "furdakettil-mine-is-sexier-dock-app-icons-omarchy-spotlight",
     "kind": "setup",
-    "title": "furdakettil: Replies \"mine is sexier\" to a jankeesvw Post About the Omarchy Dock, Showing a Dock of App Icons With a Spotlight Search",
+    "title": "furdakettil: Replies \"mine is sexier\" to a jankeesvw Post About the Omarchy Dock, Showing a Dock of App Icons",
     "author": "furdakettil",
     "author_url": "https://x.com/furdakettil",
     "source_url": "https://x.com/furdakettil/status/2127516131019923527",
@@ -151654,7 +151654,7 @@
     "source_url": "https://x.com/edneymatias/status/2127547312524136640",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "edneymatias, replying to a dhh post about the NVIDIA RTX Spark, says \"My laptop is nowhere near capable of running local models, but I was sleeping on Google Colab compute units. So I forked the  @omarchy Agents plugin to spin up cloud GPUs on demand - coding agents, Fantasi, and Flowtunes all working straight from the bar.\" and adds \"Releasing soon!\" with a screenshot. The hosted image shows a desktop with a red and orange cloud wallpaper, a \"Flowtunes\" player window showing \"Lo-fi\" and \"Faded Starlight · 81BPM · D# minor\", and an \"Agentes\" panel headed \"74 PROMPTS HOJE\" listing rows including \"Gemini Pro\", \"Claude Max 5x\", \"Google Colab 2.33 CU/h\" with \"Saldo\" (\"EU 594,49\"), \"FLUX.2 Klein 4B\", \"Qwen-Image 20B\", \"FLUX.1 Dev\" and \"ACE-Step 1.5 Turbo\"."
+    "summary": "edneymatias, replying to a dhh post about the NVIDIA RTX Spark, says \"My laptop is nowhere near capable of running local models, but I was sleeping on Google Colab compute units. So I forked the  @omarchy Agents plugin to spin up cloud GPUs on demand - coding agents, Fantasi, and Flowtunes all working straight from the bar.\" and adds \"Releasing soon!\" with a screenshot. The hosted image shows a desktop with an orange and purple cloud wallpaper, a \"Flowtunes\" player window showing \"Lo-fi\" and \"Faded Streetlight · 81 BPM · G# minor\", and an \"Agentes\" panel headed \"74 PROMPTS HOJE\" listing rows including \"Gemini Pro\", \"Claude Max 5x\", \"Google Colab 2.33 CU/h\" with \"Saldo\" (\"CU 594,49\"), \"FLUX.2 Klein 4B\", \"Qwen-Image 20B\", \"FLUX.1 Dev\" and \"ACE-Step 1.5 Turbo\"."
   },
   {
     "device": null,
@@ -151675,13 +151675,13 @@
     "image_hosted": true,
     "id": "thesoragirls-fern-local-ai-studio-omarchy-x86-64-beta-pacman-package",
     "kind": "other",
-    "title": "thesoragirls: Says \"Fern is now an OP local ai studio\" and Lists an Omarchy x86-64 Beta Pacman Package Among Its Builds",
+    "title": "thesoragirls: Calls Fern an \"OP local ai studio\" and Lists an Omarchy x86-64 Beta Pacman Package Among Its Builds",
     "author": "thesoragirls",
     "author_url": "https://x.com/thesoragirls",
     "source_url": "https://x.com/thesoragirls/status/2127547349681508567",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "thesoragirls posts \"Fern is now an OP local ai studio\" and \"100% local. Chat, Images, Video, Speech, MCP. All in one app.\" followed by sections including \"CHAT\", \"IMAGES\", \"VIDEO\", \"SPEECH\", \"DEVELOPER AND MCP\", \"SETTINGS AND GPU\", \"HARDWARE AND BUILDS\" and \"PRIVACY AND STORAGE\". Under \"HARDWARE AND BUILDS\" they list \"Omarchy x86-64 beta: pacman package, includes Python and OpenVINO, Fern Wallpapers panel\" alongside Windows, Linux AppImage and macOS builds, and they end \"All of it in one app. All of it local.\" In a same-thread reply they link the xgirls-dev/fern GitHub repo. The hosted image is a title card with a fern-leaf logo glowing green, \"Fern\", \"v0.1.50\" and \"Chat • Images • Video • Speech • MCP • 100% Local\"."
+    "summary": "thesoragirls posts \"Fern is now an OP local ai studio\" and \"100% local. Chat, Images, Video, Speech, MCP. All in one app.\" followed by sections including \"CHAT\", \"IMAGES\", \"VIDEO\", \"SPEECH\", \"DEVELOPER AND MCP\", \"SETTINGS AND GPU\", \"HARDWARE AND BUILDS\" and \"PRIVACY AND STORAGE\". Under \"HARDWARE AND BUILDS\" they list \"Omarchy x86-64 beta: pacman package, includes Python and OpenVINO, Fern Wallpapers panel\" alongside Windows, Linux AppImage and macOS builds, and they end \"All of it in one app. All of it local.\" In a same-thread reply they link the xgirls-dev/fern GitHub repo (\"Studio:\") and a Hugging Face page (\"Models:\"). The hosted image is a title card with a fern-leaf logo glowing green, \"Fern\", \"v0.1.50\" and \"Chat • Images • Video • Speech • MCP • 100% Local\"."
   },
   {
     "device": null,
@@ -151787,7 +151787,7 @@
     "source_url": "https://x.com/NicolasDorier/status/2127557654696575425",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "NicolasDorier posts \"I love omarchy... I didn't like that my ALT+TAB workflow required me to do \"ALT+TAB TAB TAB TAB TAB TAB TAB\" to select \"Mattermost\" in this screenshot.\" and says \"1 prompt, 5 min later, added a way to select with letters, so I just need to do \"ALT+TAB S\" in this example.\" with a screenshot. In a same-thread reply to 3d_nout they say \"I got inspired by foot terminal, where you do CTRL+SHIFT+O, and it shows letter on top of every URL in the terminal that you can use to open without moving mouse.\" The hosted image shows a switcher list with a letter at the left of each row, including \"Q\" for a search field, \"W\" \"ScratchPad\", \"E\" \"Signal (209)\", \"T\" \"VLC media player\", \"S\" \"foundation - BTCPay Server - Mattermost\", \"D\" \"Omarchy Project Launcher - Obsidian - Obsi…\" and \"Z\" \"Password.kdbx [Locked] - KeePassXC\"."
+    "summary": "NicolasDorier posts \"I love omarchy... I didn't like that my ALT+TAB workflow required me to do \"ALT+TAB TAB TAB TAB TAB TAB TAB\" to select \"Mattermost\" in this screenshot.\" and says \"1 prompt, 5 min later, added a way to select with letters, so I just need to do \"ALT+TAB S\" in this example.\" with a screenshot. In a same-thread reply to 3d_nout they say \"I got inspired by foot terminal, where you do CTRL+SHIFT+O, and it shows letter on top of every URL in the terminal that you can use to open without moving mouse.\" The hosted image shows a switcher list with a letter at the left of every row but the first, including \"Q\" for the highlighted \"OC | Screenshot the Windows Alt+Tab switch…\", \"W\" \"ScratchPad\", \"E\" \"Signal (209)\", \"T\" \"VLC media player\", \"S\" \"foundation - BTCPay Server - Mattermost\", \"D\" \"Omarchy Project Launcher - Obsidian - Obsi…\" and \"Z\" \"Password.kdbx [Locked] - KeePassXC\"."
   },
   {
     "device": null,
@@ -151814,7 +151814,7 @@
     "source_url": "https://x.com/ericwray_/status/2127562618768347161",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "ericwray_ posts \"Finally got @omarchy running on a old HP Pavilion dv6 with an AMD A8 cpu. On my main PC, had to get Neon to modify the USB installer to install GRUB after the install and it added a A8 specific loader because the default ones flaked because of the video drivers.\" with a photo. The hosted image shows the HP Pavilion laptop on a carpet, with a large pixel \"OMARCHY\" logo on a terminal window and lines including \"mise 2026.11.0 by @jdx\" and \"antigravity-cli@1.5.28 downloading 96.7/103.7 MB · 92 kB/s\", over a purple and pink cloud wallpaper, with notifications including \"Setup Git\" (\"Identification for code commits.\") and \"Learn Keybindings\" (\"Super + K for cheatsheet.\" and \"Super + Space for Omarchy Menu.\")."
+    "summary": "ericwray_ posts \"Finally got @omarchy running on a old HP Pavilion dv6 with an AMD A8 cpu. On my main PC, had to get Neon to modify the USB installer to install GRUB after the install and it added a A8 specific loader because the default ones flaked because of the video drivers.\" with a photo. The hosted image shows the HP Pavilion laptop with a carpet visible below it, with a large pixel \"OMARCHY\" logo on a terminal window and lines including \"mise 2026.11.0 by @jdx\" and \"antigravity-cli@1.5.20 downloading 96.7/103.7 MB · 92 kB/s\", over a purple and pink cloud wallpaper, with notifications including \"Setup Git\" (\"Identification for code commits.\") and \"Learn Keybindings\" (\"Super + K for cheatsheet.\" and \"Super + Space for Omarchy Menu.\")."
   },
   {
     "device": null,
@@ -151840,7 +151840,7 @@
     "source_url": "https://x.com/komagata/status/2127565665783701753",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "komagata posts \"Today’s Omarchy Upstream — December 1, 2026\" and \"On 30 November 2026 a busy day on the quattro development branch merged a live-editing Game Vibes Studio, a 24-hour battery history in the power panel, a hidden pre-started…\" with \"#omarchy\" and a link to the issue dated 2026-11-30. The linked page is titled \"Game Vibes Studio, battery history and switchable China edition land as boot work continues · November 30, 2026 · Omarchy Upstream\". The post has no image."
+    "summary": "komagata posts \"Today’s Omarchy Upstream — December 1, 2026\" and \"On 30 November 2026 a busy day on the quattro development branch merged a live-editing Game Vibes Studio, a 24-hour battery history in the power panel, a hidden pre-started…\" with \"#omarchy\" and a link to the issue dated 2026-11-30. The linked page is titled \"Game Vibes Studio, battery history and switchable China edition land as boot work continues · November 30, 2026 · Omarchy Upstream\". The linked page's opening line continues the cut-off text: \"a hidden pre-started browser for faster launches and a menu option to switch between the China and global editions.\" The post has no image."
   },
   {
     "device": null,
@@ -151894,7 +151894,7 @@
     "source_url": "https://x.com/omarchy/status/2127573757233418242",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "omarchy posts \"Omarchy v4.6.0 RC2 is available!\" and says \"RC2 brings a number of key fixes from RC1 as well as a couple of last-minute feature inclusion.\", adding \"If you can, please help us test this widely so we can the the official release out to the masses soon!\" and linking the v4.6.0-rc2 release on GitHub. The release notes list \"New in rc2\" items including \"Omarchy boot splash and greetd login screen\", \"Transparent menu bar, floating titlebars, and dock polish\" and \"Every install is now encrypted\". The post has no image."
+    "summary": "omarchy posts \"Omarchy v4.6.0 RC2 is available!\" and says \"RC2 brings a number of key fixes from RC1 as well as a couple of last-minute feature inclusion.\", adding \"If you can, please help us test this widely so we can the the official release out to the masses soon!\" and linking the v4.6.0-rc2 release on GitHub. The release notes list \"New in rc2\" items including \"Omarchy boot splash and greetd login screen\", \"Transparent menu bar, floating titlebars, and dock polish\" and \"Installer and live ISO\", which includes \"Every install is now encrypted\". The post has no image."
   },
   {
     "device": null,
@@ -151920,7 +151920,7 @@
     "source_url": "https://x.com/TechHutTV/status/2127574690579497023",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "TechHutTV posts \"i finally tired @omarchy this is my first impressions/review\" with a link to the YouTube video titled \"finally tried Omarchy - honest review\" on the TechHut channel, and a thumbnail. The hosted image is the thumbnail, showing a large yellow Omarchy logo with \"OMARCHY\" in white across the top, a bearded man in headphones at an orange microphone, and a blurred fastfetch-style readout behind them listing lines including \"OS: Omarchy 4.5.0-3\", \"Hyprland 0.56.2 (Wayland)\" and \"OS Age: 11 days\"."
+    "summary": "TechHutTV posts \"i finally tired @omarchy this is my first impressions/review\" with a link to the YouTube video titled \"finally tried Omarchy - honest review\" on the TechHut channel, and a thumbnail. The hosted image is the thumbnail, showing a large yellow maze-like square outline with \"OMARCHY\" in white across the top, a bearded man in headphones at an orange microphone, and a blurred fastfetch-style readout behind them listing lines including \"OS: Omarchy 4.5.0-3\", \"Hyprland 0.56.2 (Wayland)\" and \"OS Age: 11 days\"."
   },
   {
     "device": null,
@@ -151968,7 +151968,7 @@
     "image_hosted": false,
     "id": "phoronix-omarchy-4-6-rc2-encrypts-all-new-installs-gaming-optimizations",
     "kind": "idea",
-    "title": "phoronix: \"Omarchy 4.6-rc2 Now Encrypts All New Installs & Brings Gaming Optimizations\"",
+    "title": "phoronix: Reports That Omarchy 4.6-rc2 Encrypts All New Installs and Brings Gaming Optimizations",
     "author": "phoronix",
     "author_url": "https://x.com/phoronix",
     "source_url": "https://x.com/phoronix/status/2127577855793983510",
@@ -152030,6 +152030,6 @@
     "source_url": "https://x.com/deus_vult_dev/status/2127596359926808938",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "deus_vult_dev posts \"Been making my own @Omarchy plugins and its been so fun. A commander center called Omarchy Visor and since my main machine is a corsair one there were no programs that could read the AIO on it so I made my own plugin and app for managing it.\" and adds \"so much fun!\" with three screenshots. The hosted image, the third screenshot, shows the \"Corsair ONE Control\" window (\"Lighting, pump and fans - for Omarchy\") marked \"Connected\", with tiles including \"CPU · TCTL\" (\"70.6 °C\"), \"GPU\" (\"37.0 °C\") and \"COOLANT\" (\"37.3 °C\"), a \"Lighting\" section with effects including \"Solid\", \"Breathing\" and \"Gradient\" and a \"Match Omarchy theme\" toggle, and a \"Cooling\" section with profiles \"Quiet\", \"Balanced\", \"Extreme\" and \"Custom\" above a fan curve. The first screenshot shows a panel with tabs \"Now playing\", \"Calendar\" and \"Activity\" playing \"Post Punk\" by \"Mushkilla\", and the second shows a \"Corsair ONE\" panel with \"CPU temperature\" (\"70.1 °C\") and \"LIGHTING\" and \"COOLING\" options including \"Match Omarchy theme\"."
+    "summary": "deus_vult_dev posts \"Been making my own @Omarchy plugins and its been so fun. A commander center called Omarchy Visor and since my main machine is a corsair one there were no programs that could read the AIO on it so I made my own plugin and app for managing it.\" and adds \"so much fun!\" with three screenshots. The hosted image, the third screenshot, shows the \"Corsair ONE Control\" window (\"Lighting, pump and fans — for Omarchy\") marked \"Connected\", with tiles including \"CPU · TCTL\" (\"70.6 °C\"), \"GPU\" (\"37.0 °C\") and \"COOLANT\" (\"37.3 °C\"), a \"Lighting\" section with effects including \"Solid\", \"Breathing\" and \"Gradient\" and a \"Match Omarchy theme\" button, and a \"Cooling\" section with profiles \"Quiet\", \"Balanced\", \"Extreme\" and \"Custom\" above a fan curve. The first screenshot shows a panel with tabs \"Now playing\", \"Calendar\" and \"Activity\" playing \"Post Punk\" by \"Mushkilla\", and the second shows a \"Corsair ONE\" panel with \"CPU temperature\" (\"70.1 °C\") and \"LIGHTING\" and \"COOLING\" options including \"Match Omarchy theme\"."
   }
 ]
