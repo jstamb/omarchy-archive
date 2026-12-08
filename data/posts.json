@@ -152725,7 +152725,7 @@
     "source_url": "https://x.com/JoshuaSWarren/status/2126341900403663032",
     "created_at": "2026-11-27",
     "added_at": "2026-11-27",
-    "summary": "JoshuaSWarren posts \"Local AI on Linux now beats macOS on Apple Silicon.\" with \"M2 Max: Qwen3.8-2B at 215 tok/s on Linux vs 213 on macOS.\" and \"M1 Max: Qwen3-4B at 105 vs 104.\" They add \"M5 Max is next. We found why it's slow on Linux, and the fix is up for testing.\" and \"This is the work the wishlist below supports.\", linking the joshuaswarren/omarchy-mlx GitHub repo (\"MLX-compatible Vulkan and ANE backends for Apple Silicon running Linux.\"). The post quotes their earlier post saying \"What's better than saving money on Black Friday? Saving money while backing open source AI!\" and asking people shopping Amazon's deals to \"grab something off my open source AI lab wishlist.\" In a same-thread reply they say \"Should work great, the M2 family is well supported in Omarchy.\""
+    "summary": "JoshuaSWarren posts \"Local AI on Linux now beats macOS on Apple Silicon.\" with \"M2 Max: Qwen3.8-2B at 215 tok/s on Linux vs 213 on macOS.\" and \"M1 Max: Qwen3-4B at 105 vs 104.\" They add \"M5 Max is next. We found why it's slow on Linux, and the fix is up for testing.\" and \"This is the work the wishlist below supports.\", linking the joshuaswarren/omarchy-mlx GitHub repo (\"MLX-compatible Vulkan and ANE backends for Apple Silicon running Linux.\"). The post quotes their earlier post saying \"What's better than saving money on Black Friday? Saving money while backing open source AI!\" and asking people shopping Amazon's deals to \"grab something off my open source AI lab wishlist.\" In a same-thread reply to a question about running on a Mac mini with an M2 Pro they say \"Should work great, the M2 family is well supported in Omarchy.\""
   },
   {
     "device": null,
@@ -152822,7 +152822,7 @@
     "image_hosted": true,
     "id": "piyushrathore-boost-volume-directly-in-omarchy-earbuds-dj",
     "kind": "other",
-    "title": "__Piyushrathore: Says Volume Can Be Boosted Directly in Omarchy, Showing Sources Above 100%",
+    "title": "__Piyushrathore: Says Volume Can Be Boosted Directly in Omarchy, Showing Two Sources Above 100%",
     "author": "__Piyushrathore",
     "author_url": "https://x.com/__Piyushrathore",
     "source_url": "https://x.com/__Piyushrathore/status/2127676919919566892",
@@ -153015,7 +153015,7 @@
     "source_url": "https://x.com/markun8633/status/2127709996423225766",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "markun8633 posts in Japanese about \"Omarchy 4.6.0-rc2\", marking \"VMwareWorkstation\" with ❌️ and \"Proxmox、Virtualbox\" and \"Hyper-V\" with ⭕️, with footnotes saying 3D and controls failed in VMware, VirtualBox used VboxVGA, and VirtualBox and Hyper-V needed monitor settings (resolution, scale). They list no update, Japanese display, the browser and replies as OK, say the installer keeps showing Japanese and the install finished in about three minutes even in a virtual environment, and add that VMware is probably no good. The hosted image shows a Windows desktop with a black \"E-Omarchy - VMware Workstation\" window and a \"QEMU (QC-Omarchy) - noVNC\" Edge window showing an Omarchy desktop with fastfetch beside a browser on the Omarchy site reading \"Beautiful, fun & agentic Linux by DHH\". The other three images show more Windows desktops with Omarchy VM windows, including the rocket-launch wallpaper and the same fastfetch and Omarchy site views."
+    "summary": "markun8633 posts in Japanese \"⋯🥱\" and a list for \"Omarchy 4.6.0-rc2\": \"VMwareWorkstation ❌️-*1\", \"Proxmox、Virtualbox*2,3\" and \"Hyper-V*3 ⭕️\", \"Updateなし、日本語表示、\" (\"No updates, Japanese display,\") and \"ブラウザ、レスOK\" (\"browser, responsiveness OK\"), with the notes \"*1 3D,操作NG *2 VboxVGA\" (\"*1 3D, controls NG *2 VboxVGA\") and \"*3 monitor設定(解像度,scale)\" (\"*3 monitor settings (resolution, scale)\"), then \"Installerで日本語表示継続\" (\"Japanese display continues in the installer\"), \"仮想環境でも3分程でInstall完了〜😋\" (\"Install done in about 3 minutes even in a virtual environment〜😋\") and \"VMware側はダメかな〜🧶\" (\"The VMware side is probably no good〜🧶\"), with four images. The hosted image shows a Windows desktop with a black \"E-Omarchy - VMware Workstation\" window and a \"QEMU (QC-Omarchy) - noVNC\" Edge window showing an Omarchy desktop with fastfetch beside a browser on the Omarchy site reading \"Beautiful, fun & agentic Linux by DHH\". The other three images show more Windows desktops with Omarchy VM windows, including the rocket-launch wallpaper and the same fastfetch and Omarchy site views."
   },
   {
     "device": null,
@@ -153041,7 +153041,7 @@
     "source_url": "https://x.com/omarchy_tokyo/status/2127711810648187202",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "omarchy_tokyo posts in Japanese that an adjustment has landed for the dock, which appears on every workspace: with the bar placed at the bottom, the dock had been overlapping it, and after updating the dock moves to the right; with tiling as the default it stays hidden, and a position and visibility the user set are kept. The post, tagged \"#Omarchy #Linux\", links PR #20981, \"Move the dock off a bottom bar, and hide it on desktops that tile by default\", which is merged."
+    "summary": "omarchy_tokyo posts \"🍄 全ワークスペースに出るようになったドックの調整が入りました。\" (\"🍄 An adjustment has gone in for the dock that now shows up on every workspace.\"), \"バーを下に置いていると、ドックがその上に重なっていました。更新すると、ドックは右へ移ります。\" (\"If the bar is at the bottom, the dock was overlapping it. After updating, the dock moves to the right.\") and \"タイル既定では隠したまま。自分で決めた位置と表示は残ります。\" (\"With tiling as the default it stays hidden. The position and visibility you set yourself are kept.\"), with \"#Omarchy #Linux\", linking PR #20981 \"Move the dock off a bottom bar, and hide it on desktops that tile by default\" (merged). The post has no image."
   },
   {
     "device": null,
