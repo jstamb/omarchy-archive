@@ -152056,7 +152056,7 @@
     "source_url": "https://x.com/PrakashMarvin/status/2127543581493834171",
     "created_at": "2026-11-30",
     "added_at": "2026-11-30",
-    "summary": "PrakashMarvin posts \"glass mode looks amazing on @omarchy\" and \"This is blissful.\" with a screenshot. The hosted image shows X open in a translucent window, with a column of browser tabs and bookmarks at left, their own post reading \"something coming soon!\" above a phone screenshot of an \"omamic\" app (\"Paired with beast\", with \"beast\" marked \"Connected\", a microphone button and \"Mute\"), and a \"Today's News\" panel listing \"Omarchy 4.6 Update Boosts AI Workflows and Old Hardware\", \"Steam Cancels February 2027 Next Fest Amid Review Overload\" and \"Omarchy 4.6 Preview Adds Local AI and Ladybird Browser Access\"."
+    "summary": "PrakashMarvin posts \"glass mode looks amazing on @omarchy\" and \"This is blissful.\" with a screenshot. The hosted image shows X open in a translucent window, with a column of browser tabs and bookmarks at left, their own post reading \"something coming soon!\" above a phone screenshot of an \"omamic\" app (\"Paired with beast\", with \"beast\" marked \"Connected\", a microphone button and \"Mute\"), and a \"Today’s News\" panel listing \"Omarchy 4.6 Update Boosts AI Workflows and Old Hardware\", \"Steam Cancels February 2027 Next Fest Amid Review Overload\" and \"Omarchy 4.6 Preview Adds Local AI and Ladybird Browser Access\"."
   },
   {
     "device": null,
@@ -152262,7 +152262,7 @@
     "image_hosted": true,
     "id": "user-arash-dual-boot-omarchy-no-usb-drive-fable-5-2-bootable-partition",
     "kind": "setup",
-    "title": "user_arash: Dual-Boots Omarchy Without a USB Drive by Having Fable 5.2 Turn Their Own Hard Drive Partition Into a Bootable Device",
+    "title": "user_arash: Says Fable 5.2 Made Their Own Hard Drive Partition a Bootable Device, Letting Them Dual-Boot Omarchy Without a USB Drive",
     "author": "user_arash",
     "author_url": "https://x.com/user_arash",
     "source_url": "https://x.com/user_arash/status/2127591274018656277",
@@ -152288,13 +152288,13 @@
     "image_hosted": false,
     "id": "omarchy-tokyo-omarchy-update-no-longer-stops-aur-package-fails-pr-18279",
     "kind": "other",
-    "title": "omarchy_tokyo: Says Omarchy Updates No Longer Stop When One AUR Package Fails",
+    "title": "omarchy_tokyo: Says Omarchy Updates No Longer Stop When One AUR Package Fails (PR #18279)",
     "author": "omarchy_tokyo",
     "author_url": "https://x.com/omarchy_tokyo",
     "source_url": "https://x.com/omarchy_tokyo/status/2127606109947277821",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "omarchy_tokyo posts \"🍄 Omarchyの更新が、AURのパッケージが1つ失敗しても止まらなくなりました。\" (\"Omarchy updates no longer stop even if one AUR package fails.\"), \"これまではAURの段で止まり、新しいカーネルが入っていても再起動の案内が出ませんでした。\" (\"Until now they stopped at the AUR stage, and no reboot prompt appeared even when a new kernel had been installed.\") and \"失敗は記録して先へ進み、最後に再試行のコマンドを案内します。\" (\"Failures are recorded and it moves on, then shows the command to retry at the end.\"), linking PR #18279, \"Finish omarchy update when an AUR package fails to update\"."
+    "summary": "omarchy_tokyo posts \"🍄 Omarchyの更新が、AURのパッケージが1つ失敗しても止まらなくなりました。\" (\"Omarchy updates no longer stop even if one AUR package fails.\"), \"これまではAURの段で止まり、新しいカーネルが入っていても再起動の案内が出ませんでした。\" (\"Until now they stopped at the AUR stage, and no reboot prompt appeared even when a new kernel had been installed.\") and \"失敗は記録して先へ進み、最後に再試行のコマンドを案内します。\" (\"Failures are recorded and it moves on, then shows the command to retry at the end.\"), linking PR #18279, \"Finish omarchy update when an AUR package fails to update\", in the Omarchy GitHub repo, merged."
   },
   {
     "device": null,
@@ -152342,7 +152342,7 @@
     "image_hosted": false,
     "id": "cd-4-omameme-meme-sorter-omadays-daily-game-widget-omarchy-plugins",
     "kind": "plugin",
-    "title": "_cd_4: Built Two Omarchy Plugins, a Searchable Meme Sorter and a Daily Game Widget",
+    "title": "_cd_4: Builds Two Omarchy Plugins, a Searchable Meme Sorter and a Daily Game Widget",
     "author": "_cd_4",
     "author_url": "https://x.com/_cd_4",
     "source_url": "https://x.com/_cd_4/status/2127633352194719880",
@@ -152402,7 +152402,7 @@
     "source_url": "https://x.com/ewind_dev/status/2127641298761126336",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "ewind_dev posts \"我去，放 codex 给懒猫微服刷 omarchy 居然把机器刷成砖了！安装器退出以后就寄了，这种情况真从来没遇到过……\" (\"Damn, I let codex flash omarchy onto the Lazycat MicroServer and it surprisingly bricked the machine! It died right after the installer exited, I've truly never run into this before……\") and adds \"终于领悟了，we can fix everything 前面应该还有一句是 we can break everything 是吧（\" (\"Finally got it: before we can fix everything there should be another line, we can break everything, right (\"), with two photos and a video. The post quotes their earlier post saying \"如果你说的是 omarchy，我现在真的已经切过来准备更进一步使用。\" (\"If you mean omarchy, I've really already switched over and am getting ready to use it further.\"). The hosted image, the second photo, shows a white hexagonal box marked \"LC-03\" with orange and pink light strips on a dark shelf beside a white router. The first photo is a terminal window with a long Chinese-language write-up naming Codex and the Omarchy installer, and the video shows a wall-mounted screen with a blue boot screen. In a same-thread reply they name the model as \"6.2 Astra xhigh\"."
+    "summary": "ewind_dev posts \"我去，放 codex 给懒猫微服刷 omarchy 居然把机器刷成砖了！安装器退出以后就寄了，这种情况真从来没遇到过……\" (\"Damn, I let codex flash omarchy onto the Lazycat MicroServer and it surprisingly bricked the machine! It died right after the installer exited, I've truly never run into this before……\") and adds \"终于领悟了，we can fix everything 前面应该还有一句是 we can break everything 是吧（\" (\"Finally understood it: there should be one more line in front of we can fix everything, namely we can break everything, right (\"), with two photos and a video. The post quotes their earlier post saying \"如果你说的是 omarchy，我现在真的已经切过来准备更进一步使用。\" (\"If you mean omarchy, I've really already switched over and am getting ready to use it further.\"). The hosted image, the second photo, shows a white hexagonal box marked \"LC-03\" with orange and pink light strips on a dark shelf beside a white upright device with a green light. The first photo is a terminal window with a long Chinese-language write-up naming Codex and the Omarchy installer, and the video shows a screen on a dark shelf unit with a blue boot screen. In a same-thread reply they name the model as \"6.2 Astra xhigh\"."
   },
   {
     "device": null,
@@ -152455,7 +152455,7 @@
     "source_url": "https://x.com/dhh/status/2127655224902812079",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "dhh posts \"Omarchy 4.6 is landing this week. This is an enormous upgrade. Performance, battery, local AI, new apps, polish, tuning, EVERYTHING! I have processed close to 600 PRs in the last two weeks. Can't wait to share the final version!\" The post quotes an omarchy post saying \"Omarchy v4.6.0 RC2 is available!\" and \"RC2 brings a number of key fixes from RC1 as well as a couple of last-minute feature inclusion.\" In same-thread replies they say \"With a little help from an army of agent friends!\" and \"Don't think of the backlog as a queue, though. Think of it as a river.\""
+    "summary": "dhh posts \"Omarchy 4.6 is landing this week. This is an enormous upgrade. Performance, battery, local AI, new apps, polish, tuning, EVERYTHING! I have processed close to 600 PRs in the last two weeks. Can't wait to share the final version!\" The post quotes an omarchy post saying \"Omarchy v4.6.0 RC2 is available!\" and \"RC2 brings a number of key fixes from RC1 as well as a couple of last-minute feature inclusion.\" In same-thread replies they say \"With a little help from an army of agent friends!\" to a question about how so many PRs got processed, and, to a poster whose PR is still waiting for review, \"Don't think of the backlog as a queue, though. Think of it as a river.\""
   },
   {
     "device": null,
@@ -152556,13 +152556,13 @@
     "image_hosted": true,
     "id": "avillagran-native-ttfx-boot-splash-omarchy-4-6-initramfs-splash-pr-21065",
     "kind": "plugin",
-    "title": "avillagran: Shows a Native TTFX Boot Splash Running on the Omarchy 4.6 Initramfs Splash, Adapting to the Active Theme",
+    "title": "avillagran: Shows a Native TTFX Boot Splash Running on the Omarchy 4.6 Initramfs Splash in an Open PR, Adapting to the Active Theme",
     "author": "avillagran",
     "author_url": "https://x.com/avillagran",
     "source_url": "https://x.com/avillagran/status/2127668593093443639",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "avillagran posts \"Native TTFX boot splash running on Omarchy 4.6's new initramfs splash\", \"- Automatically adapts to your active Omarchy theme\" and \"- Red glitch shake on wrong LUKS password\", with \"PR:\" linking PR #21065, \"Play the boot splash logo with themed TTFX where Omarchy.Ttfx is installed\", \"cc: @dhh @ryanrhughes\" and \"One-liner installer: 👇\", with four videos. In a same-thread reply they say \"One-liner installer (try it NOW!):\", linking the avillagran/omarchy-ttfx-bootloader GitHub repo, described there as \"Portable TTFX Plymouth bootloader for Omarchy\". The hosted image is a still from the first video showing a pixel \"OMARCHY\" wordmark in orange on a black screen above a thin bar. Other frames show the wordmark in teal on a cream screen, in lavender on a dark navy screen, in blue above a padlock and password field, and a desktop with a pink and purple circle holding a dark silhouette of a large-eared creature."
+    "summary": "avillagran posts \"Native TTFX boot splash running on Omarchy 4.6's new initramfs splash\", \"- Automatically adapts to your active Omarchy theme\" and \"- Red glitch shake on wrong LUKS password\", with \"PR:\" linking open PR #21065, \"Play the boot splash logo with themed TTFX where Omarchy.Ttfx is installed\", \"cc: @dhh @ryanrhughes\" and \"One-liner installer: 👇\", with four videos. In a same-thread reply they say \"One-liner installer (try it NOW!):\", linking the avillagran/omarchy-ttfx-bootloader GitHub repo, described there as \"Portable TTFX Plymouth bootloader for Omarchy\". The hosted image is a still from the first video showing a pixel \"OMARCHY\" wordmark in orange on a black screen above a thin bar. Other frames show the wordmark in teal on a cream screen, in lavender on a dark navy screen, in blue above a padlock and password field, and a desktop with a pink and purple circle holding a dark silhouette with tall pointed ears and whiskers, surrounded by small round black shapes with eyes."
   },
   {
     "device": null,
@@ -152617,7 +152617,7 @@
     "source_url": "https://x.com/dhh/status/2127683606055108847",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "dhh posts \"I'm a tiling man through-and-through, but I'm also rather pleased with how the titlebars integration for floating windows ended up looking in Omarchy 4.6. I mean, how can you not love that cute little @herdrdev icon??\" with a screenshot. The hosted image shows a floating window with a titlebar holding a small icon at left and four window buttons at right, over a dark blue wallpaper with white streaks. Inside, a \"machines\" list (\"Local\" with \"omarchy\" and \"quattro\", \"omabot\" and \"sparks\") and an \"agents\" list sit beside a session with tabs \"omarchy\" and \"folio\", headed \"dhh-xps14\", in which the agent says \"Folio 0.7.6 is out\" and a \"recap:\" line reads \"Double-clicking an archive in Folio now extracts it; that change is merged and released as Folio 0.7.6.\" In a same-thread reply they say \"That's Nord.\""
+    "summary": "dhh posts \"I'm a tiling man through-and-through, but I'm also rather pleased with how the titlebars integration for floating windows ended up looking in Omarchy 4.6. I mean, how can you not love that cute little @herdrdev icon??\" with a screenshot. The hosted image shows a floating window with a titlebar holding a small icon at left and four window buttons at right, over a dark blue wallpaper with white streaks. Inside, a \"machines\" list (\"Local\" with \"omarchy\" and \"quattro\", \"omabot\" and \"sparks\") and an \"agents\" list sit beside a session with tabs \"omarchy\" and \"folio\", headed \"dhh-xps14\", in which the agent says \"Folio 0.7.6 is out\" and a \"recap:\" line reads \"Double-clicking an archive in Folio now extracts it; that change is merged and released as Folio 0.7.6.\" In a same-thread reply to a question about the theme (\"What theme is that?\") they say \"That's Nord.\""
   },
   {
     "device": null,
@@ -152665,7 +152665,7 @@
     "image_hosted": true,
     "id": "makrotasuss-omarchy-iphone-8-touchscreen-working",
     "kind": "setup",
-    "title": "makrotasuss: Installs Omarchy on an iPhone 8 and Gets the Touchscreen Working",
+    "title": "makrotasuss: Installs Omarchy on an iPhone 8 and Says the Touchscreen Works",
     "author": "makrotasuss",
     "author_url": "https://x.com/makrotasuss",
     "source_url": "https://x.com/makrotasuss/status/2127688014612824494",
@@ -152698,6 +152698,6 @@
     "source_url": "https://x.com/AnushElangovan/status/2127688544923840958",
     "created_at": "2026-12-01",
     "added_at": "2026-12-01",
-    "summary": "AnushElangovan posts \"Here is the fastest laptop for you @dhh : powered by Gorgon Halo / AMD 495. Omarchy 4.6-rc2 installs in 2.82 sec (my N1 RTX took about 15.3s). Time to get rid of the install animations 😂 install and boot should be sub second.\" with a video and a photo, quoting a dhh post saying \"Omarchy can now install in LESS THAN FIVE SECONDS on that beast of an AMD 495 that @AnushElangovan gave me!!\" The hosted image, the photo, shows a blue screen with a green pixel \"OMARCHY\" wordmark above \"Installed Omarchy in 2.82s\", \"You can now remove the install medium\" and a \"Reboot Now\" button, with a person reflected in the glass. Frames of the video show the same blue screen with a small animated figure above \"Installed Omarchy in 2.82s\"."
+    "summary": "AnushElangovan posts \"Here is the fastest laptop for you @dhh : powered by Gorgon Halo / AMD 495. Omarchy 4.6-rc2 installs in 2.82 sec (my N1 RTX took about 15.3s). Time to get rid of the install animations 😂 install and boot should be sub second.\" with a video and a photo, quoting a dhh post saying \"Omarchy can now install in LESS THAN FIVE SECONDS on that beast of an AMD 495 that @AnushElangovan gave me!!\" The hosted image, the photo, shows a blue screen with a green pixel \"OMARCHY\" wordmark above \"Installed Omarchy in 2.82s\", \"You can now remove the install medium\" and a \"Reboot Now\" button, with a person reflected in the glass. Frames of the video show the same blue screen with an animated square maze-like outline that gives way to the \"OMARCHY\" wordmark above \"Installed Omarchy in 2.82s\"."
   }
 ]
