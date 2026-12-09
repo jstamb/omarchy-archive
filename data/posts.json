@@ -154750,7 +154750,7 @@
     "image_hosted": true,
     "id": "pjhauser1-tensorfold-qwen-3-5-9b-omarchy-omdroid-android-6tps",
     "kind": "setup",
-    "title": "pjhauser1: Runs TensorFold and Qwen 3.5 9B in Omarchy Inside omdroid on Android, at 6 tps on Their Phone",
+    "title": "pjhauser1: Runs TensorFold and Qwen 3.5 9B in Omarchy Inside Omdroid on Android, at 6 tps on Their Phone",
     "author": "pjhauser1",
     "author_url": "https://x.com/pjhauser1",
     "source_url": "https://x.com/pjhauser1/status/2127909414480851431",
@@ -154836,7 +154836,7 @@
     "source_url": "https://x.com/AnushElangovan/status/2127935104924401853",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "AnushElangovan posts \"@dhh when you get a chance pls review\" with a link to PR #21218 in the omacom/omarchy repo, \"Install ROCm compute runtime and AMD SMI by default on AMD GPUs\" (closed, not merged), adding \"so ROCm runtime is enabled by default on systems with AMD (just like cuda).\". In a reply in the thread they tell a user \"If it does do any of that now I'm not doing my job 😂 so please report any issue and I'll make sure it is fixed\". The post has no image."
+    "summary": "AnushElangovan posts \"@dhh when you get a chance pls review\" with a link to PR #21218 in the omacom/omarchy repo, \"Install ROCm compute runtime and AMD SMI by default on AMD GPUs\" (closed, not merged), adding \"so ROCm runtime is enabled by default on systems with AMD (just like cuda).\". In a reply in the thread to a user who warns that ROCm can suddenly stop working on slightly older chips, they say \"If it does do any of that now I'm not doing my job 😂 so please report any issue and I'll make sure it is fixed\". The post has no image."
   },
   {
     "device": null,
@@ -155022,7 +155022,7 @@
     "source_url": "https://x.com/devsec_ai/status/2127985790529802745",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "devsec_ai posts \"Omarchy Install time on Alienware Core Intel I7 16GB Ram  3070 GPU gaming laptop. 2m and 1 second .\" and \"#omarchy\". In a reply in the thread they add \"Took longer to format the drive for the ISO 🤣\". The hosted image is a photo of a screen showing the pixel \"OMARCHY\" logo above \"Installed Omarchy in 2m 1s\", \"You can now remove the install medium\" and a \"Reboot Now\" button."
+    "summary": "devsec_ai posts \"Omarchy Install time on Alienware Core Intel I7 16GB Ram  3070 GPU gaming laptop. 2m and 1 second .\" and \"#omarchy\". In a reply in the thread to a user remarking that it is crazy how fast this older technology still is, they add \"Took longer to format the drive for the ISO 🤣\". The hosted image is a photo of a screen showing the pixel \"OMARCHY\" logo above \"Installed Omarchy in 2m 1s\", \"You can now remove the install medium\" and a \"Reboot Now\" button."
   },
   {
     "device": null,
@@ -155156,7 +155156,7 @@
     "source_url": "https://x.com/pacynox/status/2128010340525072591",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "pacynox posts \"I love Omarchy. I also love my Mac.\" and \"So I brought Omarchy's look and workflow to macOS itself: tiling workspaces, the top bar and panels, the launcher, and 26 themes that recolor everything at once.\", then \"No VM, no Linux, no SIP changes. Free and open source.\", linking the prashantkoirala465/omarchy-macos repo, with a video. In self-replies in the thread they say they tried the Omarchy Mac installer on their M1 Air but \"sound, the display and the trackpad weren't there for me yet\", list \"Rift for tiling, with Omarchy's workspaces and keybindings\", \"Omarchy's bar panels rebuilt as a native SwiftUI app\" and \"oma-cast ported as a launcher on ⌘Space\", note that other setups such as external displays and notched MacBooks are untested, and credit \"@dhh and everyone who builds Omarchy, plus the people behind Rift, SketchyBar, JankyBorders and oma-cast.\". The hosted image is a video still of a tiled macOS desktop with a fastfetch panel reading \"OS: macOS Golden Gate 27.2.1 (26B131) arm64\" and \"Host: MacBook Air (M1, 2020)\", Swift source code, a system monitor and a top bar."
+    "summary": "pacynox posts \"I love Omarchy. I also love my Mac.\" and \"So I brought Omarchy's look and workflow to macOS itself: tiling workspaces, the top bar and panels, the launcher, and 26 themes that recolor everything at once.\", then \"No VM, no Linux, no SIP changes. Free and open source.\", linking the prashantkoirala465/omarchy-macos repo, with a video. In self-replies in the thread they say they tried the Omarchy Mac installer on their M1 Air but \"sound, the display and the trackpad weren't there for me yet\", list \"Rift for tiling, with Omarchy's workspaces and keybindings\", \"Omarchy's bar panels rebuilt as a native SwiftUI app\", \"oma-cast ported as a launcher on ⌘Space\" and \"theme set tokyo-night switches terminal, bar, borders, Neovim and wallpaper together\", note that other setups such as external displays and notched MacBooks are untested, and credit \"@dhh and everyone who builds Omarchy, plus the people behind Rift, SketchyBar, JankyBorders and oma-cast.\". The hosted image is a video still of a tiled macOS desktop with a fastfetch panel reading \"OS: macOS Golden Gate 27.2.1 (26B131) arm64\" and \"Host: MacBook Air (M1, 2020)\", Swift source code, a system monitor and a top bar."
   },
   {
     "device": null,
@@ -155210,7 +155210,7 @@
     "source_url": "https://x.com/avillagran/status/2128017671115665599",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "avillagran posts \"gliff-win: native Windows server for @omarchy 's Gliff.\", \"1080p on GPU at 51.8 MB RAM and 0% CPU in Task Manager (RustDesk sits at 163.9 MB). Multi-monitor, combined desktop, UAC & Lock Screen\" and \"No WSL. No OpenSSH. No Relay\", linking the avillagran/gliff-win repo, with a video. In a self-reply in the thread they describe a one-line PowerShell install as a SYSTEM service with a firewall rule, and that new keys show a native Yes/No dialog on Windows; in later replies in the thread they link the avillagran/gliff-osx repo, saying \"It already exists, but I haven't done any tests\". The hosted image is a video still headed \"0% CPU. 51.8 MB RAM.\" over the Windows Task Manager in Spanish (\"Administrador de tareas\"), with the \"RustDesk Remote Desktop (3)\" row tagged \"3 procs · 163.9 MB\" and a \"gliff-win.exe\" row tagged \"4:4:4 GPU live · 51.8 MB\"."
+    "summary": "avillagran posts \"gliff-win: native Windows server for @omarchy 's Gliff.\", \"1080p on GPU at 51.8 MB RAM and 0% CPU in Task Manager (RustDesk sits at 163.9 MB). Multi-monitor, combined desktop, UAC & Lock Screen\" and \"No WSL. No OpenSSH. No Relay\", linking the avillagran/gliff-win repo, with a video. In a self-reply in the thread they describe a one-line PowerShell install as a SYSTEM service with a firewall rule, and that new keys show a native Yes/No dialog on Windows; in later replies in the thread to users asking about a Mac version they link the avillagran/gliff-osx repo, saying \"It already exists, but I haven't done any tests\". The hosted image is a video still headed \"0% CPU. 51.8 MB RAM.\" over the Windows Task Manager in Spanish (\"Administrador de tareas\"), with the \"RustDesk Remote Desktop (3)\" row tagged \"3 procs · 163.9 MB\" and a \"gliff-win.exe\" row tagged \"4:4:4 GPU live · 51.8 MB\"."
   },
   {
     "device": null,
@@ -155262,7 +155262,7 @@
     "source_url": "https://x.com/Lonbaker/status/2128034241812504650",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "Lonbaker posts \"GigaStreamer for Omarchy is starting to nail my own workflow for quick high quality local recording.\", \"Time to test live streaming this week.\" and \"UX will get some polish this weekend.\". The hosted image is a \"GigaStreamer v0.5.3\" window reading \"Intel/AMD VA-API (vah264enc)\" in the header, a \"STANDBY\" preview of an X home timeline with a webcam inset of a person in a white hoodie and a \"Follow & Subscribe for More\" banner, a \"SCENES (KEYS 1-6)\" list with \"[1] Screen + Cam 1\" selected, \"INPUTS\" (Screen, Cam 1 \"DJI Pocket\" live, Cam 2 offline, Mic), \"STREAM TO\" X.com and YouTube both \"OFF\", and buttons including \"Go Live [g]\", \"Record [r]\" and \"Mute [m]\"."
+    "summary": "Lonbaker posts \"GigaStreamer for Omarchy is starting to nail my own workflow for quick high quality local recording.\", \"Time to test live streaming this week.\" and \"UX will get some polish this weekend.\". The hosted image is a \"GigaStreamer v0.5.3\" window reading \"Intel/AMD VA-API (vah264enc)\" in the header, a \"STANDBY\" preview of an X home timeline with a webcam inset of a person in a white hoodie and a \"Follow & Subscribe for More\" banner, a \"SCENES (KEYS 1–6)\" list with \"[1] Screen + Cam 1\" selected, \"INPUTS\" (Screen, Cam 1 \"DJI Pocket\" live, Cam 2 offline, Mic), \"STREAM TO\" X.com and YouTube both \"OFF\", and buttons including \"Go Live [g]\", \"Record [r]\" and \"Mute [m]\"."
   },
   {
     "device": null,
