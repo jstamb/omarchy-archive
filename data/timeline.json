@@ -1,5 +1,129 @@
 [
   {
+    "id": "v4.6.1",
+    "version": "4.6.1",
+    "major": 4,
+    "date": "2026-12-10",
+    "published_at": "2026-12-10T00:47:25Z",
+    "tier": "tick",
+    "score": 4,
+    "headline": "Improvements",
+    "summary": "This patch release brings a wave of fixes and polish following Omarchy 4.6.0, along with linux-omarchy 7.3.6-17 on x86_64, reproducible release ISOs, and updated NVIDIA, Hyprland, and Chromium fixes.",
+    "highlights": [],
+    "contributors": [
+      {
+        "handle": "AnPod",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "BarryYangi",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "bburton",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "birkskyum",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "breymander",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "ClayStan404",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "CyberZenSec",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "dhh",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "emirb",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "Grieveren",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "hegjon",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "jasasonc",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "kwilczynski",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "monkey1911",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "ntunes",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "omarchybot",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "saria-lh",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "sergihrs",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "teo-casares",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "trukhinyuri",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "vineethrp",
+        "first_time": false,
+        "pull_request": null
+      }
+    ],
+    "release_url": "https://github.com/omacom/omarchy/releases/tag/v4.6.1",
+    "notes_chars": 6869,
+    "upstream_id": "475966609",
+    "payload_hash": "77fd75c6f3bce70cde948f539a866c0ee1d8c0aeb926b8392688b47cf136ebea",
+    "parser_version": 1
+  },
+  {
     "id": "v4.6.0",
     "version": "4.6.0",
     "major": 4,
