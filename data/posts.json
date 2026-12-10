@@ -157133,8 +157133,8 @@
     "author": "OmarchyUpdates",
     "author_url": "https://x.com/OmarchyUpdates",
     "source_url": "https://x.com/OmarchyUpdates/status/2128278082675204344",
-    "created_at": "2026-12-02",
-    "added_at": "2026-12-02",
+    "created_at": "2026-12-03",
+    "added_at": "2026-12-03",
     "summary": "OmarchyUpdates posts \"6 Omarchy shortcuts that save you reaching for the mouse. ⌨️\" and \"You don't need to memorize 40 Hyprland bindings on day one. Learn these six and the whole desktop clicks:\", listing \"Super + Space — Omarchy Menu\", \"Super + Return — Open Terminal\", \"Super + W — Close Window\", \"Super + Ctrl + T — Switch Theme (all 23 built-in)\", \"Super + F — Full Screen\" and \"Super + K — All Keybindings (the escape hatch when you forget one)\", then \"The catch: if you're coming from macOS, muscle memory will fight `Super + W` vs `Cmd + W` at first—after that, reaching for the mouse feels slow.\" and \"Which shortcut did you actually memorize first? 👇\", with a video. In a self-reply in the thread they add \"Two bonus bindings from Omarchy 4.5 worth keeping in your back pocket:\", listing \"`Super + Alt + Space` — Open the Apps dock\" and \"`Super + O` — Pop a window out (float & pin on top)\", and say all six defaults were \"verified from `omacom/omarchy` v4.5.0\", linking \"The Manual - Omarchy\" page. The hosted image is a video still of a card headed \"Save for day one.\" and \"6 Omarchy Shortcuts\", with six tiles pairing each binding with its action, from \"Super + Space\" for \"Omarchy Menu\" to \"Super + K\" for \"All Keybindings\". Other frames show \"Stop reaching for your mouse.\" over a Super and Space keycap card, the Omarchy menu, a terminal reading \"Omarchy 4.5.0\", a \"Window closed\" card, a theme list, a \"FULL SCREEN\" card and a keybindings search."
   },
   {
@@ -157159,8 +157159,8 @@
     "author": "komagata",
     "author_url": "https://x.com/komagata",
     "source_url": "https://x.com/komagata/status/2128289985531125820",
-    "created_at": "2026-12-02",
-    "added_at": "2026-12-02",
+    "created_at": "2026-12-03",
+    "added_at": "2026-12-03",
     "summary": "komagata posts \"Today’s Omarchy Upstream — December 3, 2026\" and \"The dock now shows its glassy shelf only when the workspace has a window.\" with \"#omarchy\", linking the Omarchy Upstream page for December 2, 2026, \"Auto Dock, the Tiny session and Windows dual boot on systemd-boot land in Quattro\". The post has no image."
   },
   {
@@ -157185,8 +157185,8 @@
     "author": "avillagran",
     "author_url": "https://x.com/avillagran",
     "source_url": "https://x.com/avillagran/status/2128299213708824852",
-    "created_at": "2026-12-02",
-    "added_at": "2026-12-02",
+    "created_at": "2026-12-03",
+    "added_at": "2026-12-03",
     "summary": "avillagran posts \"Flo: a file manager made to my taste, for @omarchy\", \"An ULTRA-low-resource experiment, nothing more.\", \"17 MiB open (1x), 46 MiB on 2x HiDPI, 0.1% CPU idel, one 7 MB binary. Measured, not promised.\" and \"Photos: Torres del Paine, Chile 🇨🇱\", linking the avillagran/flo repo on GitHub, with a video. The hosted image is a video still of Flo in its \"Grid\" view of a \"Torres del Paine 2026\" folder, with folders \"Base Las Torres\", \"Fauna\" and \"Glaciar Grey\", photo thumbnails of mountains, an inspector panel for \"Base Las Torres\", and the captions \"thumbnails come from a helper process\" and \"live PSS, Flo + helpers\" at \"22.9 MiB\". Other frames show a \"17 MiB\" title card, the \"Groups\" and \"List\" views, \"Space\" treemaps of what takes room on disk and a \"Measured, not promised\" card. In a reply in the thread, answering a reply under the name CaioTechLabs, they say \"But the title says it all: it's MY FILE BROWSER, to my liking, my configuration, lightweight, and in NO WAY intended to replace anything.\""
   },
   {
