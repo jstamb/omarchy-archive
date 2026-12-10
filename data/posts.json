@@ -155448,7 +155448,7 @@
     "image_hosted": true,
     "id": "pjhauser1-headless-omarchy-omdroid-tensorfold-vulkan-android-25tps-qwen-3-5",
     "kind": "setup",
-    "title": "pjhauser1: Runs a Headless Omarchy omdroid With TensorFold Vulkan for Local AI on Android, Reporting 25 Tokens per Second on Qwen 3.5",
+    "title": "pjhauser1: Runs a Headless Omarchy Omdroid With TensorFold Vulkan for Local AI on Android, Reporting 25 Tokens per Second on Qwen 3.5",
     "author": "pjhauser1",
     "author_url": "https://x.com/pjhauser1",
     "source_url": "https://x.com/pjhauser1/status/2128048670591324513",
@@ -155509,7 +155509,7 @@
     "source_url": "https://x.com/offskip_dave/status/2128054033680347392",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "offskip_dave posts \"In other news, I have been using Omarchy for exactly one year today!\", with an image. In a reply in the thread they add \"Yes, at home I use pretty much only my Mini PC with Omarchy, on the go I use a MacBook Air.\" The hosted image is a system-info readout listing \"AMD Ryzen 9 8945HS\", \"AMD Radeon 780M Graphics\", a 3840x1080 external display, \"Omarchy 4.5.0-3\", \"Linux 7.2.15-1-omarchy\", \"Hyprland 0.56.2\", the \"Ethereal\" theme, the \"Hack (13pt)\" font and \"OS Age: 365 days\"."
+    "summary": "offskip_dave posts \"In other news, I have been using Omarchy for exactly one year today!\", with an image. Asked in the thread whether it is their primary machine, they reply \"Yes, at home I use pretty much only my Mini PC with Omarchy, on the go I use a MacBook Air.\" The hosted image is a system-info readout listing \"AMD Ryzen 9 8945HS\", \"AMD Radeon 780M Graphics\", a 3840x1080 external display, \"Omarchy 4.5.0-3\", \"Linux 7.2.15-1-omarchy\", \"Hyprland 0.56.2\", the \"Ethereal\" theme, the \"Hack (13pt)\" font and \"OS Age: 365 days\"."
   },
   {
     "device": null,
@@ -155537,7 +155537,7 @@
     "source_url": "https://x.com/Remo_Pr0/status/2128054557808709901",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "Remo_Pr0 posts \"I have now time to install/test Omarchy on various iDevices. First I wanted to test it on an iPhone SE 1 (A9). Finally I saw the spilt storage screen.\" and asks henrikklee \"Does the Installer app like control the app running on the iPhone so it always needs a running iOS?\", with a photo. The hosted image is a photo of an \"Orchard Installer — Omarchy A\" window on the \"Split the storage\" step, dividing the device between \"iOS\" at \"11 GB\" and \"Omarchy A\" at \"21 GB\". In self-replies in the thread they add \"Oh it says iPad even when it’s an other iDevice\" with a second photo, and later \"It worked and I also filled out the test report for the SE on GitHub.\", linking issue #431 in the OrchardLinux/orchard repo, \"iPhone SE (S8000): test report\" (closed)."
+    "summary": "Remo_Pr0 posts \"I have now time to install/test Omarchy on various iDevices. First I wanted to test it on an iPhone SE 1 (A9). Finally I saw the spilt storage screen.\" and asks henrikklee \"Does the Installer app like control the app running on the iPhone so it always needs a running iOS?\", with a photo. The hosted image is a screenshot of an \"Orchard Installer — Omarchy A\" window on the \"Split the storage\" step, dividing the device between \"iOS\" at \"11 GB\" and \"Omarchy A\" at \"21 GB\". In self-replies in the thread they add \"Oh it says iPad even when it’s an other iDevice\" with a second photo, and later \"It worked and I also filled out the test report for the SE on GitHub.\", linking issue #431 in the OrchardLinux/orchard repo, \"iPhone SE (S8000): test report\" (closed)."
   },
   {
     "device": null,
@@ -155558,13 +155558,13 @@
     "image_hosted": true,
     "id": "tcballard-opencode-omarchy-iphone-6",
     "kind": "hardware",
-    "title": "tcballard: Runs opencode on the Omarchy iPhone 6",
+    "title": "tcballard: Runs OpenCode on the Omarchy iPhone 6",
     "author": "tcballard",
     "author_url": "https://x.com/tcballard",
     "source_url": "https://x.com/tcballard/status/2128057509567225932",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "tcballard posts \"@opencode running on the @omarchy iPhone 6… let’s see what we can do!\", with a photo. In a reply in the thread they add \"many many things. Building out skills for Orchard to build apps etc optimised for our A chip devices too\". The hosted image is a photo of a hand holding an iPhone showing the opencode logo, an \"Ask anything…\" prompt with the example \"Fix a TODO in the codebase\", the line \"Build · Big Pickle OpenCode\" and an on-screen keyboard with \"Esc\", \"Tab\", \"Ctrl\" and \"Alt\" keys, with a laptop terminal behind it."
+    "summary": "tcballard posts \"@opencode running on the @omarchy iPhone 6… let’s see what we can do!\", with a photo. In a reply in the thread to a user who wrote \"Many great things!\", they add \"many many things. Building out skills for Orchard to build apps etc optimised for our A chip devices too\". The hosted image is a photo of a hand holding an iPhone showing the opencode logo, an \"Ask anything…\" prompt with the example \"Fix a TODO in the codebase\", the line \"Build · Big Pickle OpenCode\" and an on-screen keyboard with \"Esc\", \"Tab\", \"Ctrl\" and \"Alt\" keys, with a laptop terminal behind it."
   },
   {
     "device": null,
@@ -155591,7 +155591,7 @@
     "source_url": "https://x.com/omarchy_tokyo/status/2128074193996787862",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "omarchy_tokyo posts \"🍄 Omarchyで、初めてcliampを開くとテーマ曲が流れるようになりました。\" (\"🍄 In Omarchy, a theme song plays the first time you open cliamp.\"), \"Omarchy Radioの曲を1回だけ再生し、失敗した起動は数えず3回で諦めます。\" (\"It plays the Omarchy Radio song only once; failed launches are not counted, and it gives up after 3.\") and \"新規ユーザーは初期設定で受け取り、既存はcliamp未起動の場合だけ対象です。\" (\"New users get it with the initial setup, and existing users only if they have not launched cliamp yet.\"), linking PR #20983 in the omacom/omarchy repo, \"Play the Omarchy welcome tune the first time cliamp opens\" (merged). The post has no image."
+    "summary": "omarchy_tokyo posts \"🍄 Omarchyで、初めてcliampを開くとテーマ曲が流れるようになりました。\" (\"🍄 In Omarchy, a theme song plays the first time you open cliamp.\"), \"Omarchy Radioの曲を1回だけ再生し、失敗した起動は数えず3回で諦めます。\" (\"It plays the Omarchy Radio song only once; failed launches are not counted, and it gives up after 3.\") and \"新規ユーザーは初期設定で受け取り、既存はcliamp未起動の場合だけ対象です。\" (\"New users get it with the initial setup, and existing users only if they have not launched cliamp yet.\"), with \"#Omarchy #Linux\", linking PR #20983 in the omacom/omarchy repo, \"Play the Omarchy welcome tune the first time cliamp opens\" (merged). The post has no image."
   },
   {
     "device": null,
@@ -155646,7 +155646,7 @@
     "source_url": "https://x.com/NotJustShaking/status/2128076012592169199",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "NotJustShaking posts \"That's it! The deed is done. This house is clean Carol Ann! 100% Omarchy everywhere, PC, iMac, Laptop!\", with a photo. In a reply in the thread they add \"I'm running stable on my PC, and RC1 everywhere else!\" The hosted image is a photo of a white laptop on the Omarchy desktop with a rocket-launch wallpaper and the notifications \"Setup Wi-Fi\" (\"Click to configure the wireless network.\"), \"Setup Git\" (\"Identification for code commits.\") and \"Learn Keybindings\" (\"Super + K for cheatsheet.\" and \"Super + Space for Omarchy Menu.\")."
+    "summary": "NotJustShaking posts \"That's it! The deed is done. This house is clean Carol Ann! 100% Omarchy everywhere, PC, iMac, Laptop!\", with a photo. Asked in the thread whether they run the stable build or the latest one, they reply \"I'm running stable on my PC, and RC1 everywhere else!\" The hosted image is a photo of a white laptop on the Omarchy desktop with a rocket-launch wallpaper and the notifications \"Setup Wi-Fi\" (\"Click to configure the wireless network.\"), \"Setup Git\" (\"Identification for code commits.\") and \"Learn Keybindings\" (\"Super + K for cheatsheet.\" and \"Super + Space for Omarchy Menu.\")."
   },
   {
     "device": null,
@@ -155893,7 +155893,7 @@
     "source_url": "https://x.com/NotJustShaking/status/2128097390791917717",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "NotJustShaking posts \"What has Omarchy done for me?\", writing \"Parkinson’s had forced me to stop working, and for a long time I didn’t have any goals.\" and \"Finding AI was the first thing that shifted that.\" and adding \"Then I found Omarchy, and it gave me a desktop I wanted to tinker with. Once I’d started tinkering, I kept finding things I wanted to build.\" They list \"I wanted a little widget to tell me when to look up at the sky. That turned into OMANOVA. I built Nearest Aircraft because I’m still the bloke who wants to know what’s flying over the house. I built Canary for service alerts and somehow ended up making a Windows version of that too.\" and end with \"So, @dhh  and the Omarchy community: thank you.\" The post has no image."
+    "summary": "NotJustShaking posts \"What has Omarchy done for me?\", writing \"Parkinson’s had forced me to stop working, and for a long time I didn’t have any goals.\" and \"Finding AI was the first thing that shifted that.\" and adding \"Then I found Omarchy, and it gave me a desktop I wanted to tinker with. Once I’d started tinkering, I kept finding things I wanted to build.\" They list \"I wanted a little widget to tell me when to look up at the sky. That turned into OMANOVA. I built Nearest Aircraft because I’m still the bloke who wants to know what’s flying over the house. I built Canary for service alerts and somehow ended up making a Windows version of that too.\" and end with \"So, @dhh  and the Omarchy community: thank you. You made something I wanted to get my hands on at a time when I didn’t want to do much at all. That’s done more for me than I think you realise.\" The post has no image."
   },
   {
     "device": null,
@@ -155919,7 +155919,7 @@
     "source_url": "https://x.com/omarchystore/status/2128099369412927701",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "omarchystore posts \"7 Omarchy themes you need to try right now 🎨 Which number wins? 👇\", \"Made by @iamdothash 💚\" and \"🎵 Music by Billy Legal #billylegal\", linking the \"Omarchy Store – Apps, Themes & Plugins for Omarchy Linux\" site, with a video. The hosted image is the \"05/07\" card for \"Reverie\" \"by @dothash.win\", showing a screenshot of terminal, code and file-list panels beside a square green logo. The other cards are \"Glory Antic\", \"Monokai\" \"by @dothash.win\", \"One Dark Pro\", \"Cattppuccin Glass\", \"Pretty CVNT\" \"by Walker Millgress\" and \"Pina\" \"by @dothash.win\", followed by a card reading \"An independent community project\"."
+    "summary": "omarchystore posts \"7 Omarchy themes you need to try right now 🎨 Which number wins? 👇\", \"Made by @iamdothash 💚\" and \"🎵 Music by Billy Legal #billylegal\", linking the \"Omarchy Store – Apps, Themes & Plugins for Omarchy Linux\" site, with a video. The hosted image is the \"05/07\" card for \"Reverie\" \"by @dothash.win\", showing a screenshot of terminal, code and file-list panels beside a square green logo. The other cards are \"Glory Antic\", \"Monokai\" \"by @dothash.win\", \"One Dark Pro\", \"Cattpuccin Glass\", \"Pretty CVNT\" \"by Walker Millgress\" and \"Pina\" \"by @dothash.win\", followed by a card reading \"An independent community project\"."
   },
   {
     "device": null,
@@ -155946,7 +155946,7 @@
     "source_url": "https://x.com/martiano/status/2128099495556812883",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "martiano posts \"Thanks to @emirbeganovic Try Omarchy's CI now runs on @namespacelabs and take ~5 minutes to complete, versus 50 on GitHub.\" and \"This will meaningfully speed up PRs. Thanks Namespace for sponsoring Omarchy!\", with an image. The post quotes their earlier post saying \"Over 50 minutes to run CI for a Try Omarchy PR in GitHub.\" and \"The macOS runners are specially affected, supply is much more limited.\" The hosted image is a GitHub checks panel reading \"All checks have passed\" and \"9 successful checks\", listing \"Build\" jobs for macos-15, macos-26 and macos-27, \"Guest contracts\", \"Guest desktop\" and \"Guest package install\" jobs on Linux, and \"Tests\" jobs for the same three macOS versions."
+    "summary": "martiano posts \"Thanks to @emirbeganovic Try Omarchy's CI now runs on @namespacelabs and take ~5 minutes to complete, versus 50 on GitHub.\" and \"This will meaningfully speed up PRs. Thanks Namespace for sponsoring Omarchy!\", with an image. The post quotes their earlier post saying \"Over 50 minutes to run CI for a Try Omarchy PR in GitHub.\" and \"The macOS runners are specially affected, supply is much more limited.\", with a photo of a GitHub checks list reading \"1 in progress check\" and \"7 successful checks\". The hosted image is a GitHub checks panel reading \"All checks have passed\" and \"9 successful checks\", listing \"Build\" jobs for macos-15, macos-26 and macos-27, \"Guest contracts\", \"Guest desktop\" and \"Guest package install\" jobs on Linux, and \"Tests\" jobs for the same three macOS versions."
   },
   {
     "device": null,
@@ -156029,7 +156029,7 @@
     "source_url": "https://x.com/expondR/status/2128116506676670921",
     "created_at": "2026-12-02",
     "added_at": "2026-12-02",
-    "summary": "expondR posts \"Built journalctl support right into wheely.  Now you can debug faster in omarchy.\", with a video. The post quotes the dhh post saying \"All Linux problems are shallow before the eye of the agent. (Even the ones you caused yourself!).\" The hosted image is a video still of a Wheely search for \"logs\" returning \"Logs\" and \"Log Warnings\". Other frames show a title card reading \"YOUR LOGS, ONE SEARCH AWAY.\", the Wheely radial menu, journal log views and a closing card with the project's GitHub path."
+    "summary": "expondR posts \"Built journalctl support right into wheely.  Now you can debug faster in omarchy.\", with a video. The post quotes the dhh post saying \"All Linux problems are shallow before the eye of the agent. (Even the ones you caused yourself!).\", with a screenshot of an X thread about web apps opening to a blank gray window and a reply reading \"Ask your agent to take a look. It'll find a fix in no time.\" The hosted image is a video still of a Wheely search for \"logs\" returning \"Logs\" and \"Log Warnings\". Other frames show a title card reading \"YOUR LOGS, ONE SEARCH AWAY.\", the Wheely radial menu, journal log views and a closing card reading \"GITHUB.COM/XPOND/WHEELY\"."
   },
   {
     "device": null,
