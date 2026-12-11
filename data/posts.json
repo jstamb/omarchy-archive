@@ -157457,7 +157457,7 @@
     "image_hosted": true,
     "id": "aprabin045-vice-city-radial-launcher-for-omarchy",
     "kind": "plugin",
-    "title": "aprabin045: Shares the Vice City Radial Launcher, a Vice City-Style Radial Launcher for Omarchy",
+    "title": "aprabin045: Shares the Vice City Radial Launcher for Omarchy, With Menu Categories, Apps, Open Windows and Live Search",
     "author": "aprabin045",
     "author_url": "https://x.com/aprabin045",
     "source_url": "https://x.com/aprabin045/status/2128381224674886048",
@@ -157705,7 +157705,7 @@
     "image_hosted": true,
     "id": "tcballard-omarchy-4-6-animated-tokyo-launch-wallpaper-by-default",
     "kind": "theme",
-    "title": "tcballard: Says Omarchy 4.6 Ships With the Animated Tokyo Launch Wallpaper by Default",
+    "title": "tcballard: Says Omarchy 4.6 Is Shipping With the Animated Tokyo Launch Wallpaper by Default",
     "author": "tcballard",
     "author_url": "https://x.com/tcballard",
     "source_url": "https://x.com/tcballard/status/2128428060684980574",
@@ -157990,7 +157990,7 @@
     "source_url": "https://x.com/pjhauser1/status/2128481447967133838",
     "created_at": "2026-12-03",
     "added_at": "2026-12-03",
-    "summary": "pjhauser1 posts \"Yep. I'm running @NousResearch Hermes and Antigravity, in an app that has a full @omarchy user space in\" with a link to the zweck/omdroid GitHub repo, and \"this has made my android tablet my full time laptop replacement\", with a video. In replies in the thread they name the device as \"Xiaomi mi pad 8 pro but it'll run on any decent android tablet\" and add \"I've tested it on Snapdragon 8 Elite and it is like native performance but I need more device tests to see about optimising it\". The hosted image is a video still of a tablet in a keyboard case, split between an \"Antigravity CLI 1.5.25\" session answering \"hello\" with \"Hello! How can I help you today?\" and a \"Hermes Agent\" session replying \"Hello. What are you working on?\". Other frames show a hand on the keyboard case with a web page on the tablet, and an Android home screen of app icons over a rocket-launch wallpaper."
+    "summary": "pjhauser1 posts \"Yep. I'm running @NousResearch Hermes and Antigravity, in an app that has a full @omarchy user space in\" with a link to the zweck/omdroid GitHub repo, and \"this has made my android tablet my full time laptop replacement\", with a video. In replies in the thread they name the device as \"Xiaomi mi pad 8 pro but it'll run on any decent android tablet\" and add \"I've tested it on Snapdragon 8 Elite and it is like native performance but I need more device tests to see about optimising it\". The hosted image is a video still of a tablet in a keyboard case, split between an \"Antigravity CLI 1.5.23\" session answering \"hello\" with \"Hello! How can I help you today?\" and a \"Hermes Agent\" session replying \"Hello. What are you working on?\". Other frames show a hand on the keyboard case with a web page on the tablet, and an Android home screen of app icons over a rocket-launch wallpaper."
   },
   {
     "device": null,
@@ -158128,6 +158128,6 @@
     "source_url": "https://x.com/nick_mune0127/status/2128489576109125964",
     "created_at": "2026-12-03",
     "added_at": "2026-12-03",
-    "summary": "nick_mune0127 posts \"unkernel by @_pi0_ is so cool.\" and \"I've been working on something similar since March, at the machine level. Tidemark emulates a whole PC in a browser tab, so it boots unmodified ISOs and cloud images.\", adding \"It does x86-64, Arm64 and RISC-V, with UEFI, disks, networking, a screen, and guest OpenGL and Vulkan through WebGL2 and WebGPU.\" and \"Since it's a whole machine, it isn't Linux-only. Debian, Ubuntu and Omarchy (encrypted disk, Hyprland) install from their own ISOs, and BSDs, Windows or your own hobby OS should boot the same way.\", with boot-to-login times of \"QEMU+KVM 37s, QEMU TCG 74s, Tidemark 60s (light mode 28s)\", ending \"Really fun to see this space take off, thanks @_pi0_. What should I boot next?\", with a video. In self-replies in the thread they link the Tidemark demo site and the @tidemarksh/sdk package on npm, and say \"It installs from an ISO like any other VM, so a distro like Omarchy works too\", quoting their earlier post saying \"Omarchy, installed from its ISO, running in a browser tab 🤯\". The hosted image is a video still of four tiles labeled \"x86-64 PC (UEFI)\", \"Arm64 PC (UEFI)\", \"RISC-V PC (UEFI)\" and \"Light machine (Linux in wasm)\" booting side by side, captioned \"Debian 13 images as they are, firmware to login prompt (4x)\". Other frames show \"A Debian machine with Docker, resumed in seconds. docker run nginx (3x)\", \"nginx in the guest, served to its own browser tab\" with a \"Welcome to nginx!\" page, \"VS Code and go run, in the same machine (sped up)\" and \"Hello from Go, served from the guest\"."
+    "summary": "nick_mune0127 posts \"unkernel by @_pi0_ is so cool.\" and \"I've been working on something similar since March, at the machine level. Tidemark emulates a whole PC in a browser tab, so it boots unmodified ISOs and cloud images.\", adding \"It does x86-64, Arm64 and RISC-V, with UEFI, disks, networking, a screen, and guest OpenGL and Vulkan through WebGL2 and WebGPU.\" and \"Since it's a whole machine, it isn't Linux-only. Debian, Ubuntu and Omarchy (encrypted disk, Hyprland) install from their own ISOs, and BSDs, Windows or your own hobby OS should boot the same way.\", with boot-to-login times of \"QEMU+KVM 37s, QEMU TCG 74s, Tidemark 60s (light mode 28s)\", ending \"Really fun to see this space take off, thanks @_pi0_. What should I boot next?\", with a video. In self-replies in the thread they link the Tidemark demo site and the @tidemarksh/sdk package on npm, post a photo of two tables, \"Tidemark vs QEMU (time in seconds, lower is better)\" and \"Tidemark light vs unkernel (time in seconds, lower is better)\", with \"Full numbers against QEMU and unkernel. Same computer, same commands, timed inside the guest\", and say \"It installs from an ISO like any other VM, so a distro like Omarchy works too\", quoting their earlier post saying \"Omarchy, installed from its ISO, running in a browser tab 🤯\". The hosted image is a video still of four tiles labeled \"x86-64 PC (UEFI)\", \"Arm64 PC (UEFI)\", \"RISC-V PC (UEFI)\" and \"Light machine (Linux in wasm)\" booting side by side, captioned \"Debian 13 images as they are, firmware to login prompt (4x)\". Other frames show \"A Debian machine with Docker, resumed in seconds. docker run nginx (3x)\", \"nginx in the guest, served to its own browser tab\" with a \"Welcome to nginx!\" page, \"VS Code and go run, in the same machine (sped up)\" and \"Hello from Go, served from the guest\"."
   }
 ]
