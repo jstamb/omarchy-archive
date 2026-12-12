@@ -160302,7 +160302,7 @@
     "source_url": "https://x.com/JoshuaSWarren/status/2128835120534597985",
     "created_at": "2026-12-04",
     "added_at": "2026-12-04",
-    "summary": "JoshuaSWarren posts \"I have been experimenting with Ergo, Inkling and Qwen4 each running on Apple Silicon under Linux (Omarchy).\", \"I also have experiments running with RDMA between my M1 MacStudio and a Spark to cluster and serve Ergo.\" and \"Most interesting breakthroughs have come from novel uses of the Apple Neural Engine, especially on the M5 and M6.\", ending with \"Confirming a few numbers this morning and then I will post details and GitHub links.\" In same-thread replies they suggest pointing an agent at the aurora-silicon/aurora-installer and aurora-silicon/linux GitHub repos so it can walk M5 owners through \"how to use a packaged Aurora installer to install Linux and then how to install Omarchy edge on top of that\", say \"I have been running Omarchy on the m6 for over a month now\", and, asked about M5 Ultra Mac Studios, answer \"Yes. It's what I plan to run on my M5 Ultra once it finally arrives.\" The post has no image."
+    "summary": "JoshuaSWarren posts \"I have been experimenting with Ergo, Inkling and Qwen4 each running on Apple Silicon under Linux (Omarchy).\", \"I also have experiments running with RDMA between my M1 MacStudio and a Spark to cluster and serve Ergo.\" and \"Most interesting breakthroughs have come from novel uses of the Apple Neural Engine, especially on the M5 and M6.\", ending with \"Confirming a few numbers this morning and then I will post details and GitHub links.\" In same-thread replies they suggest pointing an agent at the aurora-silicon/aurora-installer and aurora-silicon/linux GitHub repos so it can walk M5 owners through \"how to use a packaged Aurora installer to install Linux and then how to install Omarchy edge on top of that\", say \"I have been running Omarchy on the m6 for over a month now. I use it headless so I haven’t confirmed the desktop experience is perfect\", and, asked about M5 Ultra Mac Studios, answer \"Yes. It's what I plan to run on my M5 Ultra once it finally arrives.\" The post has no image."
   },
   {
     "device": null,
@@ -160512,7 +160512,7 @@
     "image_hosted": false,
     "id": "omarchycentral-snapdragon-x2-surface-pro-12th-edition-oled-lcd-type-cover-before-unlock",
     "kind": "hardware",
-    "title": "omarchycentral: Says Omarchy Detects the Snapdragon X2 Surface Pro 12th Edition, Handles Its OLED and LCD Panels and Gets the Type Cover Typing Before Disk Unlock",
+    "title": "omarchycentral: Says Merged Omarchy Support for the Snapdragon X2 Surface Pro 12th Edition Lands in the Next Version, With OLED and LCD Panels and Type Cover Typing Before Disk Unlock",
     "author": "omarchycentral",
     "author_url": "https://x.com/omarchycentral",
     "source_url": "https://x.com/omarchycentral/status/2128869132535787622",
