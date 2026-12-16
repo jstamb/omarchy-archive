@@ -8,11 +8,11 @@
     "note": null
   },
   "omarchy-hub": {
-    "last_attempt_at": "2026-12-15",
-    "last_success_at": "2026-12-15",
-    "upstream_count": 20,
-    "indexed_count": 20,
-    "excluded_count": 1,
+    "last_attempt_at": "2026-12-16",
+    "last_success_at": "2026-12-16",
+    "upstream_count": 114,
+    "indexed_count": 114,
+    "excluded_count": 0,
     "note": null
   }
 }
