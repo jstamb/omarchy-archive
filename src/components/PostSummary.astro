@@ -1,0 +1,15 @@
+---
+import type { linkedText } from '../lib/linked-text.mjs';
+
+interface Props {
+  parts: ReturnType<typeof linkedText>;
+}
+
+const { parts } = Astro.props;
+---
+
+{parts.length > 0 && (
+  <p class="pagehead__lede">{parts.map(({ text, targetId }) => (
+    targetId ? <a href={`/posts/${targetId}/`}>{text}</a> : text
+  ))}</p>
+)}

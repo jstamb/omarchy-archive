@@ -1,11 +1,13 @@
 // Writes src/generated/summary.json: the small slice of site-wide data the
 // layout, sidebar and cards need (counts, meta, sources, latest release, the
-// creator slug map). SSR routes import this instead of data/*.json, so the
+// creator slug map). Only the post route needs the separate post-links.json.
+// SSR routes import these instead of data/*.json, so the
 // Worker bundle stays small and never parses the 5.5 MB plugin catalog.
 // Run automatically from astro.config.mjs; the output is gitignored.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { creatorSlugMap } from './lib/creators.mjs';
+import { buildPostLinks } from './lib/post-links.mjs';
 
 export function buildSummary(root) {
   const read = (f) => JSON.parse(readFileSync(join(root, 'data', f), 'utf8'));
@@ -35,20 +37,26 @@ export function buildSummary(root) {
     },
     latestRelease: timeline[0] ? { version: timeline[0].version, date: timeline[0].date } : null,
     creatorSlugs: creatorSlugMap({ themes, plugins, posts }),
+    postLinks: buildPostLinks(posts),
   };
 }
 
-export function writeSummary(root) {
-  const dir = join(root, 'src', 'generated');
-  mkdirSync(dir, { recursive: true });
-  const out = join(dir, 'summary.json');
-  const next = `${JSON.stringify(buildSummary(root))}\n`;
+function writeIfChanged(out, value) {
+  const next = `${JSON.stringify(value)}\n`;
   let prev = '';
   try {
     prev = readFileSync(out, 'utf8');
   } catch {}
   if (prev !== next) writeFileSync(out, next);
   return out;
+}
+
+export function writeSummary(root) {
+  const dir = join(root, 'src', 'generated');
+  mkdirSync(dir, { recursive: true });
+  const { postLinks, ...summary } = buildSummary(root);
+  writeIfChanged(join(dir, 'post-links.json'), postLinks);
+  return writeIfChanged(join(dir, 'summary.json'), summary);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

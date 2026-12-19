@@ -3,11 +3,14 @@ import ArchiveActions from '../../components/ArchiveActions.astro';
 import Card from '../../components/Card.astro';
 import Lightbox from '../../components/Lightbox.astro';
 import CommandBox from '../../components/CommandBox.astro';
+import PostSummary from '../../components/PostSummary.astro';
 import SourceBadge from '../../components/SourceBadge.astro';
 import TagList from '../../components/TagList.astro';
+import linkIndex from '../../generated/post-links.json';
 import Base from '../../layouts/Base.astro';
 import { cacheHeaders, env, getPost, postPageData } from '../../lib/db';
 import { authorLabel, formatDate, hostOf, pluginSlug, statusLabel } from '../../lib/format';
+import { linkedText, type PostLink } from '../../lib/linked-text.mjs';
 import { creatorHref, creatorSlug } from '../../lib/summary';
 import { isXStatusUrl } from '../../lib/x-url';
 
@@ -18,11 +21,15 @@ const { DB } = env(Astro.locals);
 const post = await getPost(DB, Astro.params.id ?? '');
 if (!post) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain' } });
 
-const { relatedThemes, relatedPlugins, replacement, nearby } = await postPageData(DB, post);
+const index = linkIndex as unknown as Record<string, PostLink[]>;
+const parts = linkedText(post, Object.hasOwn(index, post.id) ? index[post.id] : []);
+const linkedIds = parts.flatMap(({ targetId }) => targetId ? [targetId] : []);
+const { relatedThemes, relatedPlugins, replacement, nearby } = await postPageData(DB, post, linkedIds);
 const authorLink = creatorHref(post.author);
 const state = statusLabel(post.status);
 cacheHeaders(Astro.response.headers, [
   `post:${post.id}`,
+  ...linkedIds.map((id) => `post:${id}`),
   ...(creatorSlug(post.author) ? [`creator:${creatorSlug(post.author)}`] : []),
   ...post.related_plugin_ids.map((id) => `plugin:${pluginSlug(id)}`),
 ]);
@@ -48,7 +55,7 @@ const searchType = post.kind === 'setup' ? 'setup' : post.kind === 'idea' ? 'gui
   <div class="detail">
     <div class="pagehead">
       <h1>{post.title}</h1>
-      {post.summary && <p class="pagehead__lede">{post.summary}</p>}
+      <PostSummary parts={parts} />
       {state && <p class="notice">{state}{replacement && <> — now <a href={`/posts/${replacement.id}/`}>{replacement.title}</a></>}</p>}
     </div>
 

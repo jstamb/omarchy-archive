@@ -191,6 +191,10 @@ Changed your mind later? Open an issue and your setup comes down. No argument.
 
 On every push to `main`, `.github/workflows/deploy.yml` runs validate, then `bot/sync-d1.mjs`, `bot/sync-r2.mjs`, `astro build`, `wrangler deploy` and `bot/purge-cache.mjs`.
 
+**Automatic links in post summaries.** Keep summaries in plain text and tag posts with specific topics such as `secure-boot`. At each build, `bot/lib/post-links.mjs` looks for those words in the summary and in another active post’s headline. Both posts must carry the tag. Popular topics need a second shared topic or a reference to the same theme or plugin. When the evidence is weak, the text stays unlinked.
+
+The post page renders one link at most in short summaries and up to two in longer ones. It skips destinations already linked in the summary when choosing “More like this” cards. Run `node bot/build-summary.mjs` to regenerate `src/generated/post-links.json` for inspection. Each entry stores the text offset, exact phrase and destination post ID. The index stays on the server. No extra D1 queries or content edits are needed.
+
 **Writes follow changes, not archive size.** `bot/sync-d1.mjs` diffs `sync_state.commit..HEAD` and hashes every record in each changed file. It re-checks only the differing ids against the hashes stored in D1, so a re-run writes nothing. Before writing anything it checks a budget (`PER_SYNC_BUDGET`, default 20,000 rows, and `DAILY_BUDGET`, default 60,000 rows, read from D1 analytics or a ledger) and exits 2 with no writes if the sync would exceed it. Plugin `stars` and `last_seen_at` are left out of the hash, so catalog churn costs nothing. Measured locally: a 25-post scrape writes about 105–110 rows, and an SEO polish writes 8–55.
 
 ```sh

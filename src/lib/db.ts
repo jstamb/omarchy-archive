@@ -34,7 +34,7 @@ export async function getPost(db: D1Database, id: string) {
   return row ? (JSON.parse(row.doc) as Post) : null;
 }
 
-export async function postPageData(db: D1Database, post: Post) {
+export async function postPageData(db: D1Database, post: Post, linkedIds: string[] = []) {
   const [themes, plugins, replacement, nearbyRows] = await Promise.all([
     byIds<Theme>(db, 'themes', post.related_theme_ids ?? []),
     byIds<Plugin>(db, 'plugins', post.related_plugin_ids ?? []),
@@ -48,7 +48,7 @@ export async function postPageData(db: D1Database, post: Post) {
   ]);
   const tags = new Set(post.tags ?? []);
   const nearby = docs<Post>(nearbyRows.results)
-    .filter((other) => (other.tags ?? []).some((tag) => tags.has(tag)))
+    .filter((other) => !linkedIds.includes(other.id) && (other.tags ?? []).some((tag) => tags.has(tag)))
     .slice(0, 3);
   return {
     relatedThemes: (post.related_theme_ids ?? []).map((id) => themes.get(id)).filter((t): t is Theme => !!t),

@@ -299,6 +299,33 @@ test('an out of range search page recovers to a reachable results page', async (
   expect(await page.locator('main [data-search-results] a').evaluateAll(links => links.every(link => link.getAttribute('href').startsWith('/plugins/')))).toBe(true);
 });
 
+test.describe('in-content post links', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('summary links are rendered on the server and lead to the intended posts', async ({ page }) => {
+    const posts = JSON.parse(readFileSync(new URL('../../data/posts.json', import.meta.url), 'utf8'));
+    const index = JSON.parse(readFileSync(new URL('../../src/generated/post-links.json', import.meta.url), 'utf8'));
+    const post = posts.find((p) => index[p.id]?.length === 2);
+    expect(post).toBeTruthy();
+    await page.goto(`/posts/${post.id}/`);
+    const lede = page.locator('main .pagehead__lede');
+    expect(await lede.textContent()).toBe(post.summary);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', post.summary);
+    await expect(page.locator('main h1 a')).toHaveCount(0);
+    const anchors = lede.locator('a');
+    await expect(anchors).toHaveCount(2);
+    for (const [i, [, text, id]] of index[post.id].entries()) {
+      await expect(anchors.nth(i)).toHaveText(text);
+      await expect(anchors.nth(i)).toHaveAttribute('href', `/posts/${id}/`);
+      await expect(page.locator(`main [data-card] a[href="/posts/${id}/"]`)).toHaveCount(0);
+    }
+    const target = posts.find((p) => p.id === index[post.id][0][2]);
+    await anchors.first().click();
+    await expect(page.locator('main h1')).toHaveText(target.title);
+    await expect(page.locator('footer').first()).toBeVisible();
+  });
+});
+
 test('post pages link related plugins by dashed slug, and the link resolves', async ({ page }) => {
   const file = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../data/posts.json');
   const post = JSON.parse(readFileSync(file, 'utf8')).find((record) => (record.related_plugin_ids ?? []).some((id) => id.includes('.')));
