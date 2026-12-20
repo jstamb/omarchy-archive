@@ -80,6 +80,39 @@ test('explicit shared catalog references outrank loose matches and events stay d
   assert.equal(buildPostLinks([setup, meetup]).setup, undefined);
   const other = post('other', 'Tokyo Night guide', ['tokyo-night', 'guide']);
   assert.equal(buildPostLinks([setup, other, meetup, theme]).setup[0][2], 'theme');
+  const calendar = post('calendar', 'Tokyo Night calendar entry', ['tokyo-night', 'event']);
+  assert.deepEqual(buildPostLinks([setup, calendar]), {});
+});
+
+test('ambiguous phrases need corroboration and incidental wording cannot act as a topic', () => {
+  const kitty = post('kitty', 'Kitty remote control', ['remote-control', 'kitty']);
+  const tv = post('tv', 'TV Remote Control', ['remote-control', 'uber-tv']);
+  assert.deepEqual(buildPostLinks([kitty, tv]), {});
+  const setting = post('setting', 'Remote control over a socket', ['kitty', 'remote-control']);
+  assert.deepEqual(buildPostLinks([tv, setting, kitty]).kitty, [[6, 'remote control', 'setting']]);
+  for (const word of ['progress', 'driver', 'work in progress']) {
+    const tags = ['apple-silicon', word.replaceAll(' ', '-')];
+    assert.deepEqual(buildPostLinks([post('a', 'iOS ' + word, tags), post('b', 'Kernel ' + word, tags)]), {});
+  }
+});
+
+test('a passing phrase across categories needs a stronger reason to link', () => {
+  const source = post('machine', 'A portable setup', ['disk-encryption'], {
+    kind: 'setup', summary: 'I enabled disk encryption.',
+  });
+  const target = post('utility', 'Disk encryption status', ['disk-encryption'], { kind: 'plugin' });
+  assert.equal(buildPostLinks([source, target]).machine, undefined);
+  const links = buildPostLinks([source, { ...target, tags: [...target.tags, 'guide'] }]);
+  assert.deepEqual(links.machine, [[10, 'disk encryption', 'utility']]);
+});
+
+test('an update favors the original author over another project with the same name', () => {
+  const posts = [
+    post('update', 'Task Manager v2', ['task-manager'], { author: 'alex' }),
+    post('alternative', 'Task Manager for Omarchy', ['task-manager'], { author: 'sam' }),
+    post('original', 'Task Manager v1', ['task-manager'], { author: 'alex' }),
+  ];
+  assert.deepEqual(buildPostLinks(posts).update, [[0, 'Task Manager', 'original']]);
 });
 
 test('popular topics require a second signal and retain matches beyond the first candidates', () => {

@@ -191,7 +191,7 @@ Changed your mind later? Open an issue and your setup comes down. No argument.
 
 On every push to `main`, `.github/workflows/deploy.yml` runs validate, then `bot/sync-d1.mjs`, `bot/sync-r2.mjs`, `astro build`, `wrangler deploy` and `bot/purge-cache.mjs`.
 
-**Automatic links in post summaries.** Keep summaries in plain text and tag posts with specific topics such as `secure-boot`. At each build, `bot/lib/post-links.mjs` looks for those words in the summary and in another active post’s headline. Both posts must carry the tag. Popular topics need a second shared topic or a reference to the same theme or plugin. When the evidence is weak, the text stays unlinked.
+**Automatic links in post summaries.** Keep summaries in plain text and tag posts with specific topics such as `secure-boot`. At each build, `bot/lib/post-links.mjs` looks for those words in the summary and in another active post’s headline. Both posts must carry the tag. Popular or ambiguous topics need a second shared topic or a reference to the same theme or plugin. Guides and posts by the same author get preference among similar matches. When the evidence is weak, the text stays unlinked.
 
 The post page renders one link at most in short summaries and up to two in longer ones. It skips destinations already linked in the summary when choosing “More like this” cards. Run `node bot/build-summary.mjs` to regenerate `src/generated/post-links.json` for inspection. Each entry stores the text offset, exact phrase and destination post ID. The index stays on the server. No extra D1 queries or content edits are needed.
 

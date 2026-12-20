@@ -14,8 +14,20 @@ const generic = new Set(`
   release-candidate omarchy-update x-article old-laptop files reboot first-impressions
   alpha digest omarchy-store explaining-omarchy today-in-omarchy omarchy-upstream
   omarchy-evangelist omarchy-byte first-plugin community-plugin dev-branch rc-channel ai-agent coding-agents
+  progress work-in-progress next-update second-life workflow work-flow reviews episode series
+  vibe-coded github-stars intro live omarchy-themes linux-omarchy dark-theme
   weekly evangelist self-hosted keyboard-first ai-generated sudo packages updates offline floating
 `.trim().split(/\s+/));
+
+// Useful for comparing two posts (e.g. printer drivers), weak as link text.
+const contextOnly = new Set(`
+  driver drivers port ports theme-aware dark light blue green orange fork merge merged
+  record recording script usage local
+`.trim().split(/\s+/));
+
+// These terms have unrelated meanings even in a small sample. Treat them
+// like popular topics so a terminal setting can't point to a TV remote.
+const ambiguous = new Set(['remote-control', 'field-notes', 'window-management']);
 
 const MAX_PER_CONTEXT = 48;
 const MIN_GAP = 48;
@@ -90,7 +102,8 @@ function record(post) {
     sourceKey: sourceKey(post.source_url),
     named: mentions(prose(headline), topics),
     guide,
-    event: /\b(meetup|conference|lightning[ -]talk)\b/i.test(headline) || post.tags.includes('meetup'),
+    event: /\b(meetup|conference|lightning[ -]talk)\b/i.test(headline) ||
+      post.tags.some((tag) => tag === 'meetup' || tag === 'event'),
   };
 }
 
@@ -104,12 +117,16 @@ function rank(source, target, tag, text) {
   const sameAuthor = source.author && source.author === target.author;
   if (!shared.length) {
     if (source.event !== target.event) return 0;
+    // A passing phrase across different kinds needs a guide, a related
+    // author, or the distinctive spelling of a name or model like RTX 3090.
+    const focused = source.named.has(tag) || sameAuthor || source.guide || target.guide || source.kind === target.kind;
+    if (phrase && !focused && !/\d|[A-Z].*[A-Z]/.test(text)) return 0;
     if (!phrase && (!source.named.has(tag) || !(sameAuthor || target.guide) || !/[A-Z0-9]/.test(text))) return 0;
   }
   // Strong shared context outranks a generic guide. Prefer a headline's
   // main subject to a passing reference near the end.
   return 2 + (sameItem ? 5 : 0) + 5 * shared.length + (phrase ? 2 : 0) +
-    (target.guide ? 3 : 0) + (source.kind === target.kind ? 2 : 0) +
+    (target.guide ? 3 : 0) + (sameAuthor ? 1 : 0) + (source.kind === target.kind ? 2 : 0) +
     (target.named.get(tag).start < 32 ? 2 : 0) + (source.named.has(tag) ? 1 : 0);
 }
 
@@ -117,7 +134,7 @@ function rank(source, target, tag, text) {
 // For popular terms, look up candidates by a second topic or catalog ID
 // before applying the cap, so niche combinations stay discoverable.
 function candidatesFor(tag, targets) {
-  if (targets.length <= (tag.includes('-') ? 24 : 12)) return () => targets;
+  if (!ambiguous.has(tag) && targets.length <= (tag.includes('-') ? 24 : 12)) return () => targets;
   const groups = new Map();
   targets.sort((a, b) => Number(b.guide) - Number(a.guide) || byId(a, b));
   for (const target of targets) {
@@ -135,6 +152,7 @@ function targetIndex(records) {
   const index = new Map();
   for (const post of records) {
     for (const tag of post.named.keys()) {
+      if (contextOnly.has(tag)) continue;
       if (versionTag.test(tag) && (post.author?.toLowerCase() !== 'omarchy' ||
           !post.tags.includes('release') || post.tags.includes('release-candidate'))) continue;
       if (!index.has(tag)) index.set(tag, []);
