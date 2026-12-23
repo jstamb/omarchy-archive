@@ -1,5 +1,176 @@
 [
   {
+    "id": "v4.6.2",
+    "version": "4.6.2",
+    "major": 4,
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T22:32:06Z",
+    "tier": "node",
+    "score": 8,
+    "headline": "New hardware",
+    "summary": "This patch release brings more than a hundred fixes since Omarchy 4.6.1. It adds support for the Microsoft Surface Pro 12th Edition and the Radxa Orion O6 / O6N, fixes sleep, power and Wi-Fi on a long list of laptops, gets color right on Apple Silicon displ…",
+    "highlights": [
+      "Support the Radxa Orion O6 and O6N boards, with Mali Vulkan and CIX Sky1 audio, by @ClayStan404 in #20090",
+      "Add front camera tuning for the ASUS Zenbook A14 (UX3407NA) by @bburton in #21026",
+      "Add front camera tuning for the Surface Laptop 8 by @elmarculino in #22668",
+      "Tune the Lenovo Yoga Slim 7x 14Q8X9 speakers by @mich-de in #22309",
+      "Install the right audio package on the HP OmniBook 3 16-ct0 by @vineethrp in #22130",
+      "Show the Surface Pro 11's battery cycle count by @turbineBMW in #20484"
+    ],
+    "contributors": [
+      {
+        "handle": "a-polle",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "aattilio",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "abdelkareemkobo",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "AnPod",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "atavacron",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "bburton",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "birkskyum",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "braam76",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "ClayStan404",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "crkva",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "Cynnamoroll",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "dhh",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "elmarculino",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "emirb",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "jasasonc",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "JJRPF",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "jpo",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "loeclos",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "malik-na",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "mich-de",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "omarchybot",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "satchlj",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "scottjones",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "stphliyz-lgtm",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "surim0n",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "ThePrimeagen",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "turbineBMW",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "vincentkoc",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "vineethrp",
+        "first_time": false,
+        "pull_request": null
+      }
+    ],
+    "release_url": "https://github.com/omacom/omarchy/releases/tag/v4.6.2",
+    "notes_chars": 11557,
+    "upstream_id": "491196963",
+    "payload_hash": "ecf7bbfbc740be4a8176f3474a0c198dacaa6f887299a4b150ed65e223f3b11b",
+    "parser_version": 1
+  },
+  {
     "id": "v4.6.1",
     "version": "4.6.1",
     "major": 4,
