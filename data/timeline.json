@@ -1,5 +1,39 @@
 [
   {
+    "id": "v4.6.3",
+    "version": "4.6.3",
+    "major": 4,
+    "date": "2026-12-24",
+    "published_at": "2026-12-24T11:33:35Z",
+    "tier": "tick",
+    "score": 3,
+    "headline": "Improvements",
+    "summary": "This small patch release follows Omarchy 4.6.2 with targeted fixes for Wi-Fi power save, Hermes 1.x setup, Ventoy live-USB installs, and faster encrypted NVMe writes on fresh installs.",
+    "highlights": [],
+    "contributors": [
+      {
+        "handle": "cyppe",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "dhh",
+        "first_time": false,
+        "pull_request": null
+      },
+      {
+        "handle": "emirb",
+        "first_time": false,
+        "pull_request": null
+      }
+    ],
+    "release_url": "https://github.com/omacom/omarchy/releases/tag/v4.6.3",
+    "notes_chars": 2281,
+    "upstream_id": "495960817",
+    "payload_hash": "c1eb69cb55f3687b3dafd98c629242c21906d384c71ea822405fc6aa549cb0c2",
+    "parser_version": 1
+  },
+  {
     "id": "v4.6.2",
     "version": "4.6.2",
     "major": 4,
