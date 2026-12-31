@@ -188,15 +188,16 @@
     "stars": 207,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/netmojo-systems/omdrop-plugin.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-19",
     "first_seen_at": "2026-09-20",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-29"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "com.omastorm.radar",
@@ -559,15 +560,16 @@
     "stars": 80,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/quanru/doubao-say.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-23",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-26"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "jankeesvw.notification-center",
@@ -1603,7 +1605,7 @@
     "name": "Syncthing",
     "author": "ilyaZar",
     "summary": "An elegant Syncthing interface with intuitive multi-folder and multi-device management. Includes a redesigned web UI with optional Omarchy theme integration, while retaining support for Syncthing’s original Web UI. Monitor file activity and easily manage folder sharing across machines. Review pending device and folder-sharing invitations. The screenshot shows the modern webUI under the Nord theme (left) and the plugin with open folder addition view (right).",
-    "repo_url": "https://github.com/omarchy-QOL/syncshell",
+    "repo_url": "https://github.com/syncshell/syncshell",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.ilyazar.syncthing",
     "image": "https://plugins.omarchy.org/assets/img/plugins/11-omarchy-qol-syncshell-card.webp",
     "image_hosted": false,
@@ -1621,16 +1623,16 @@
     "stars": 42,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/omarchy-QOL/syncshell.git --enable"
+      "command": "omarchy plugin add https://github.com/syncshell/syncshell.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-14",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/11-omarchy-qol-syncshell-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-10-28"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "tech.greyforge.reprieve",
@@ -1854,16 +1856,17 @@
     "stars": 37,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/Elevate08/qs-bitwarden-cli.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-24",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/9-elevate08-qs-bitwarden-cli-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-10-28"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.aryan-techie.todoist",
@@ -2509,7 +2512,7 @@
     "name": "Omarchy Bitwarden",
     "author": "icyleaf",
     "summary": "Fast Bitwarden vault search, credential copy, and security manager for Omarchy.",
-    "repo_url": "https://github.com/icyleaf/omarchy-bitwarden",
+    "repo_url": "https://github.com/omawarden/omarchy-bitwarden-plugin",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=icyleaf.bitwarden",
     "image": "https://plugins.omarchy.org/assets/img/plugins/7-icyleaf-omarchy-bitwarden-card.webp",
     "image_hosted": false,
@@ -2526,15 +2529,15 @@
     "stars": 26,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/icyleaf/omarchy-bitwarden.git --enable"
+      "command": "omarchy plugin add https://github.com/omawarden/omarchy-bitwarden-plugin.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-20",
     "first_seen_at": "2026-09-21",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-28"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "im0001gt.screens",
@@ -2838,7 +2841,7 @@
     "name": "OmaCal",
     "author": "Carmine Paolino",
     "summary": "Omarchy's stock clock and calendar with your calendars laid over it: HEY, Google Calendar and .ics feeds side by side, per-calendar event chips on the month grid, a day view, new events from the panel or a quick-add shortcut, reminders as notifications, the next event in the bar, and HEY time tracking.",
-    "repo_url": "https://github.com/crmne/omacal",
+    "repo_url": "https://github.com/crmne/omarchy-calendar",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=crmne.omacal",
     "image": "https://plugins.omarchy.org/assets/img/plugins/5-crmne-omacal-card.webp",
     "image_hosted": false,
@@ -2856,15 +2859,15 @@
     "stars": 22,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/crmne/omacal.git --enable"
+      "command": "omarchy plugin add https://github.com/crmne/omarchy-calendar.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-28",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-20"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "gigasolo.omavoice",
@@ -3407,7 +3410,7 @@
     "name": "Advanced Audio Control",
     "author": "ssupt",
     "summary": "Advanced PipeWire and WirePlumber audio mixer for Omarchy: devices, multi-output groups, Bluetooth codecs, safety policies, microphone privacy, audio scenes, persistent routing rules, graph and service diagnostics, channel tests, support reports, and guarded recovery",
-    "repo_url": "https://github.com/ssupt/omarchy-audio-control",
+    "repo_url": "https://github.com/luoshuu/omarchy-audio-control",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=ssupt.audio-control",
     "image": "https://plugins.omarchy.org/assets/img/plugins/5-ssupt-omarchy-audio-control-card.webp",
     "image_hosted": false,
@@ -3425,16 +3428,16 @@
     "stars": 18,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/ssupt/omarchy-audio-control.git --enable"
+      "command": "omarchy plugin add https://github.com/luoshuu/omarchy-audio-control.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-14",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/5-ssupt-omarchy-audio-control-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-10-26"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "mohamedmansour.finance",
@@ -5352,15 +5355,16 @@
     "stars": 11,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/hisnameismarco/OLauncher.git --enable"
+      "command": null,
+      "hint": "The marketplace reports a compatibility problem. Check the listing before installing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-22",
     "first_seen_at": "2026-09-22",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-08"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "ussego.otoru",
@@ -6741,7 +6745,7 @@
     "name": "Advanced Bluetooth Audio",
     "author": "ssupt",
     "summary": "Adds Bluetooth device details, reliable controls, codec selection, and per-device connect-time audio policies",
-    "repo_url": "https://github.com/ssupt/omarchy-bluetooth-audio",
+    "repo_url": "https://github.com/luoshuu/omarchy-bluetooth-audio",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=ssupt.bluetooth-audio",
     "image": "https://plugins.omarchy.org/assets/img/plugins/5-ssupt-omarchy-bluetooth-audio-card.webp",
     "image_hosted": false,
@@ -6759,16 +6763,16 @@
     "stars": 9,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/ssupt/omarchy-bluetooth-audio.git --enable"
+      "command": "omarchy plugin add https://github.com/luoshuu/omarchy-bluetooth-audio.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-14",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/5-ssupt-omarchy-bluetooth-audio-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-10-08"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "raiden-meixelysia.omarchy-pets",
@@ -7160,15 +7164,16 @@
     "stars": 9,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/PSthelyBlog/omarchy-hermes-companion.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-20",
     "first_seen_at": "2026-09-21",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-29"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "silvaio.gamemode",
@@ -10601,15 +10606,16 @@
     "stars": 6,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/nocstah/omacards.git --enable"
+      "command": null,
+      "hint": "No current install command. Check the marketplace listing for status."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-22",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-19",
-    "status": "unavailable",
-    "last_changed_at": "2026-10-20"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "turbinebmw.omaview",
@@ -11582,7 +11588,7 @@
     "name": "Omamesh",
     "author": "Josh Clarke",
     "summary": "MeshCore companions, nodes, and messages in the Omarchy bar.",
-    "repo_url": "https://github.com/clartek/omamesh",
+    "repo_url": "https://github.com/ctrlaltjosh/omamesh",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=clartek.omamesh",
     "image": "https://plugins.omarchy.org/assets/img/plugins/7-clartek-omamesh-card.webp",
     "image_hosted": false,
@@ -11600,15 +11606,15 @@
     "stars": 6,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/clartek/omamesh.git --enable"
+      "command": "omarchy plugin add https://github.com/ctrlaltjosh/omamesh.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-09",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-28"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "azterisk.boot",
@@ -11834,15 +11840,16 @@
     "stars": 5,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/ReidenXerx/omarchy-omagram.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-19",
     "first_seen_at": "2026-09-20",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-26"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.manateelazycat.tray-bar",
@@ -17388,15 +17395,16 @@
     "stars": 4,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/ozdil/omarchy-omastudio.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-21",
     "first_seen_at": "2026-09-22",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-26"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.leosilver.gap-resize",
@@ -19179,15 +19187,16 @@
     "stars": 4,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/kostadinkadiev/omarchy-remote-desktop.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-08",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-28"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "luneth90.omamigrate",
@@ -19713,15 +19722,16 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/ekollof/omaconnect.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-11",
     "first_seen_at": "2026-09-11",
-    "last_seen_at": "2026-10-19",
-    "status": "unavailable",
-    "last_changed_at": "2026-10-20"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "hancore.keyboard-center",
@@ -23002,16 +23012,17 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/PatrickFanella/omarchy-superproductivity.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-26",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/14-patrickfanella-omarchy-superproductivity-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-10-08"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.sspaeti.neomd",
@@ -23319,7 +23330,7 @@
     "name": "Skill Manager",
     "author": "Firstpick",
     "summary": "Link unchanged local skills across Pi, OpenCode, Claude Code, Cursor, and Codex CLI, with compatibility warnings.",
-    "repo_url": "https://github.com/Firstp1ck/omarchy-skill-manager",
+    "repo_url": "https://github.com/Firstp1ck/sync-agent-skills",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=firstpick.skill-manager",
     "image": "https://plugins.omarchy.org/assets/img/plugins/9-firstp1ck-omarchy-skill-manager-card.webp",
     "image_hosted": false,
@@ -23338,15 +23349,15 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/Firstp1ck/omarchy-skill-manager.git --enable"
+      "command": "omarchy plugin add https://github.com/Firstp1ck/sync-agent-skills.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-08",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-08"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "iamcheyan.lock-screen",
@@ -24075,15 +24086,16 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/meviusisback/botty.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-22",
     "first_seen_at": "2026-09-22",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-08"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.selfcrypto.power-saving",
@@ -24188,7 +24200,7 @@
     "name": "Omarchy Beam",
     "author": "TouchWorkStation",
     "summary": "Turn any link into a scannable QR code — copy or pass a link, press a shortcut, scan. Fully local, no network.",
-    "repo_url": "https://github.com/TouchWorkStation/Omarchy-Beam-",
+    "repo_url": "https://github.com/MyOwnDataCenter/Omarchy-Beam-",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=beam",
     "image": "https://plugins.omarchy.org/assets/img/plugins/16-touchworkstation-omarchy-beam--card.webp",
     "image_hosted": false,
@@ -24205,14 +24217,15 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/TouchWorkStation/Omarchy-Beam-.git --enable"
+      "command": "omarchy plugin add https://github.com/MyOwnDataCenter/Omarchy-Beam-.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-22",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.sirallap.swapkin",
@@ -24904,7 +24917,7 @@
     "name": "Moonraker Printer Plus",
     "author": "saurasanchezpablo (based on Moonraker Printer by prodpixa)",
     "summary": "Klipper/Moonraker 3D printer in the bar: progress, time left, temperatures, live camera, AFC filament lanes and tool changes, notifications, print tools, and Spoolman. Extends prodpixa's Moonraker Printer.",
-    "repo_url": "https://github.com/saurasanchezpablo/omarchy-moonraker",
+    "repo_url": "https://github.com/TheOlympusCloud/omarchy-moonraker",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.saurasanchezpablo.moonraker-plus",
     "image": "https://plugins.omarchy.org/assets/img/plugins/17-saurasanchezpablo-omarchy-moonraker-card.webp",
     "image_hosted": false,
@@ -24922,15 +24935,15 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/saurasanchezpablo/omarchy-moonraker.git --enable"
+      "command": "omarchy plugin add https://github.com/TheOlympusCloud/omarchy-moonraker.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-08",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-09"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.ptgamr.omamux",
@@ -25002,7 +25015,7 @@
     "name": "Cursor Style",
     "author": "taxin-404",
     "summary": "Pick the cursor theme and size",
-    "repo_url": "https://github.com/taxin-404/oma-cursor-style",
+    "repo_url": "https://github.com/taxin404/oma-cursor-style",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=taxin.cursor-style",
     "image": "https://plugins.omarchy.org/assets/img/plugins/9-taxin-404-oma-cursor-style-card.webp",
     "image_hosted": false,
@@ -25020,16 +25033,16 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/taxin-404/oma-cursor-style.git --enable"
+      "command": "omarchy plugin add https://github.com/taxin404/oma-cursor-style.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-02",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/9-taxin-404-oma-cursor-style-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-10-11"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.majkelll.omarchy-keymaps",
@@ -25868,7 +25881,7 @@
     "name": "Hardwarchy",
     "author": "Tymur Bogach",
     "summary": "Modular hardware monitoring for Omarchy. Minimal in the bar. Customizable in the menu.",
-    "repo_url": "https://github.com/tymurbogach/hardwarchy",
+    "repo_url": "https://github.com/tymurbogach/omarchy-hardwarchy",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.tymurbogach.hardwarchy",
     "image": "https://plugins.omarchy.org/assets/img/plugins/11-tymurbogach-hardwarchy-card.webp",
     "image_hosted": false,
@@ -25887,15 +25900,15 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/tymurbogach/hardwarchy.git --enable"
+      "command": "omarchy plugin add https://github.com/tymurbogach/omarchy-hardwarchy.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-02",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-20"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "cleaner.zamkara.ati",
@@ -26652,15 +26665,16 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/28allday/omaplex.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-17",
     "first_seen_at": "2026-10-18",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-26"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.stash-11.dock",
@@ -26950,15 +26964,16 @@
     "stars": 3,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/entroit/omaflow.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-15",
     "first_seen_at": "2026-09-15",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-28"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.prodpixa.moonraker",
@@ -32918,7 +32933,7 @@
     "name": "Faraday",
     "author": "Bob Prendergast",
     "summary": "Reversible laptop isolation with Caged, Selective, and Normal modes.",
-    "repo_url": "https://github.com/bprendie/faraday",
+    "repo_url": "https://github.com/we4zl/faraday",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.bprendie.faraday",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-bprendie-faraday-card.webp",
     "image_hosted": false,
@@ -32935,14 +32950,15 @@
     "stars": 2,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/bprendie/faraday.git --enable"
+      "command": "omarchy plugin add https://github.com/we4zl/faraday.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-06",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "ollywarren.sparks",
@@ -35509,7 +35525,7 @@
     "name": "Kids Math",
     "author": "Omarchy Kids",
     "summary": "A native 3D Math Garden and Discovery Trail: counting, primes, powers, coordinates, angles, area and slope, plus Number Lab and tutor skill checks.",
-    "repo_url": "https://github.com/mikeg0/omarchy-kids-math",
+    "repo_url": "https://github.com/bon5-ai/omarchy-kids-math",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=omarchykids.math",
     "image": "https://plugins.omarchy.org/assets/img/plugins/6-mikeg0-omarchy-kids-math-card.webp",
     "image_hosted": false,
@@ -35527,15 +35543,15 @@
     "stars": 2,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/mikeg0/omarchy-kids-math.git --enable"
+      "command": "omarchy plugin add https://github.com/bon5-ai/omarchy-kids-math.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-13",
     "first_seen_at": "2026-09-14",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-09-22"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.ferc10110.save-them-all",
@@ -39358,15 +39374,16 @@
     "stars": 2,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/meviusisback/omarchy-dropdown-terminal.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-22",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-19",
-    "status": "unavailable",
-    "last_changed_at": "2026-10-20"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "eudionelima.bookomarchy",
@@ -40727,7 +40744,7 @@
     "name": "Daikin AC Controls",
     "author": "Sai",
     "summary": "Control a Home Assistant Daikin climate entity from Omarchy, with temperature, mode, fan, power, and history controls.",
-    "repo_url": "https://github.com/twentylines/omarchy-daikin-control",
+    "repo_url": "https://github.com/twentylines/omarchy-ac",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=sai.homeassistant-ac",
     "image": null,
     "image_hosted": false,
@@ -40746,14 +40763,15 @@
     "stars": 2,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/twentylines/omarchy-daikin-control.git --enable"
+      "command": "omarchy plugin add https://github.com/twentylines/omarchy-ac.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-04",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "xolghadr.screen-off",
@@ -57215,7 +57233,7 @@
     "name": "Shortcut Helper",
     "author": "Cytracon",
     "summary": "Hold Super, Ctrl, or Alt for one second to see the Hyprland shortcuts that still work from those modifiers. Combinations stay on one line; release or click to dismiss.",
-    "repo_url": "https://github.com/cytracon/shortcuts",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-shortcuts",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.cytracon.shortcuts",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-shortcuts-card.webp",
     "image_hosted": false,
@@ -57232,16 +57250,16 @@
     "stars": 1,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/shortcuts.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-shortcuts.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-06",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-shortcuts-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.pongalmighty.beattime",
@@ -57315,7 +57333,7 @@
     "name": "Catsync",
     "author": "Cytracon",
     "summary": "Google Drive sync for Omarchy. Bar status and settings. If Catsync is missing, the panel installs it. No OAuth credentials here.",
-    "repo_url": "https://github.com/cytracon/omarchy-catsync",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-bar-catsync",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.cytracon.catsync",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-catsync-card.webp",
     "image_hosted": false,
@@ -57332,16 +57350,16 @@
     "stars": 1,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/omarchy-catsync.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-bar-catsync.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-06",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-catsync-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "kiryuuki.oma-netscan",
@@ -61968,16 +61986,17 @@
     "stars": 1,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/bismawy/omaga-sync.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-30",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/7-bismawy-omaga-sync-card.webp",
-    "last_seen_at": "2026-10-19",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
-    "status": "unavailable",
-    "last_changed_at": "2026-10-20"
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.weedwhitesandwine.omafetti",
@@ -66994,7 +67013,7 @@
     "name": "Omawin",
     "author": "Diogo Chaves",
     "summary": "Microsoft Windows 11 from the bar: start, connect to, pause and stop Omarchy's Windows VM (virtual machine, RDP) in one click, tune its cores, RAM and disk, and keep its login. No terminal, no docker group.",
-    "repo_url": "https://github.com/diogochaves/omarchy-omawin",
+    "repo_url": "https://github.com/diogochaves/omawin",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=chaves.omawin",
     "image": "https://plugins.omarchy.org/assets/img/plugins/11-diogochaves-omarchy-omawin-card.webp",
     "image_hosted": false,
@@ -67012,15 +67031,15 @@
     "stars": 1,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/diogochaves/omarchy-omawin.git --enable"
+      "command": "omarchy plugin add https://github.com/diogochaves/omawin.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-16",
     "first_seen_at": "2026-09-17",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-08"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.mb-jambon.omapods",
@@ -69427,14 +69446,16 @@
     "stars": 1,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/07dcolem/omarchy-appimages.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-23",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "larissa04alves.omadoro",
@@ -75103,7 +75124,7 @@
     "name": "Omipods",
     "author": "Felipe Oliboni",
     "summary": "Per-earbud and case battery, plus an ANC/transparency mode switch, for Redmi/Xiaomi earbuds, in the Omarchy status bar.",
-    "repo_url": "https://github.com/felipeoliboni/omipods",
+    "repo_url": "https://github.com/f0liboni/omipods",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=foliboni.omipods",
     "image": "https://plugins.omarchy.org/assets/img/plugins/13-felipeoliboni-omipods-card.webp",
     "image_hosted": false,
@@ -75122,15 +75143,15 @@
     "stars": 1,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/felipeoliboni/omipods.git --enable"
+      "command": "omarchy plugin add https://github.com/f0liboni/omipods.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-13",
     "first_seen_at": "2026-10-14",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-15"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "meperdonas.devstack",
@@ -77088,15 +77109,16 @@
     "stars": 1,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/edree0x/edree0x.stage-control-plus.git --enable"
+      "command": null,
+      "hint": "The marketplace reports a compatibility problem. Check the listing before installing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-16",
     "first_seen_at": "2026-10-17",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-20"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.warriorssami.jarvis-meter",
@@ -81048,7 +81070,7 @@
     "name": "Window controls",
     "author": "Cytracon",
     "summary": "A compact control bar on every Hyprland window: minimize, maximize, float, and close.",
-    "repo_url": "https://github.com/cytracon/omarchy-window-controls",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-window-controls",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.cytracon.window-controls",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-window-controls-card.webp",
     "image_hosted": false,
@@ -81066,15 +81088,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/omarchy-window-controls.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-window-controls.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-11",
     "first_seen_at": "2026-09-12",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-09-22"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.johnboscocjt.ramdisk",
@@ -83407,7 +83429,7 @@
     "name": "Snake",
     "author": "Jon Håvard Gundersen",
     "summary": "Something to do while the build's compiling and the agent's still thinking. Snake, in your top bar.",
-    "repo_url": "https://github.com/jhgundersen/omarchy-snake-plugin",
+    "repo_url": "https://github.com/iznobeat/omarchy-snake-plugin",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=jhgundersen.snake",
     "image": "https://plugins.omarchy.org/assets/img/plugins/11-jhgundersen-omarchy-snake-plugin-card.webp",
     "image_hosted": false,
@@ -83425,16 +83447,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/jhgundersen/omarchy-snake-plugin.git --enable"
+      "command": "omarchy plugin add https://github.com/iznobeat/omarchy-snake-plugin.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-17",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/11-jhgundersen-omarchy-snake-plugin-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.filipechagas.omapin",
@@ -84674,7 +84696,7 @@
     "name": "Oh No! More Agents",
     "author": "Jon Håvard Gundersen",
     "summary": "Autonomous agents with no supervisor, no plan, and one umbrella each. A level carves itself, a dozen-odd of them work out how to get through it, and you watch.",
-    "repo_url": "https://github.com/jhgundersen/omarchy-oh-no-more-agents-plugin",
+    "repo_url": "https://github.com/iznobeat/omarchy-oh-no-more-agents-plugin",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=jhgundersen.oh-no-more-agents",
     "image": "https://plugins.omarchy.org/assets/img/plugins/11-jhgundersen-omarchy-oh-no-more-agents-plugin-card.webp",
     "image_hosted": false,
@@ -84691,16 +84713,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/jhgundersen/omarchy-oh-no-more-agents-plugin.git --enable"
+      "command": "omarchy plugin add https://github.com/iznobeat/omarchy-oh-no-more-agents-plugin.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-18",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/11-jhgundersen-omarchy-oh-no-more-agents-plugin-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "terminal.minesweeper",
@@ -86141,16 +86163,17 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/luinbytes/omarchy-codex-usage.git --enable"
+      "command": null,
+      "hint": "The marketplace reports a compatibility problem. Check the listing before installing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-20",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/9-luinbytes-omarchy-codex-usage-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.mohuddle.liturgy-of-the-hours",
@@ -100261,7 +100284,7 @@
     "name": "Newgrounds Radio",
     "author": "brenc (Newgrounds)",
     "summary": "Stream Newgrounds Radio with live now-playing track info and art",
-    "repo_url": "https://github.com/brenc/omarchy-newgrounds-radio",
+    "repo_url": "https://github.com/newgrounds-inc/omarchy-newgrounds-radio",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=brenc.newgrounds-radio",
     "image": "https://plugins.omarchy.org/assets/img/plugins/5-brenc-omarchy-newgrounds-radio-card.webp",
     "image_hosted": false,
@@ -100279,16 +100302,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/brenc/omarchy-newgrounds-radio.git --enable"
+      "command": "omarchy plugin add https://github.com/newgrounds-inc/omarchy-newgrounds-radio.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-08-30",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/5-brenc-omarchy-newgrounds-radio-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "eduard.bouncing-ball",
@@ -109250,7 +109273,7 @@
     "name": "Tilix (Cytracon)",
     "author": "Cytracon",
     "summary": "Tiling terminal for Omarchy (splits, bookmarks, AI CLIs). Opens Tilix and shows the installed version. If missing, the panel installs it.",
-    "repo_url": "https://github.com/cytracon/omarchy-tilix",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-bar-tilix",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.cytracon.tilix",
     "image": null,
     "image_hosted": false,
@@ -109268,23 +109291,23 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/omarchy-tilix.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-bar-tilix.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-06",
     "original_asset_url": null,
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.cytracon.syscare",
     "name": "SysCare",
     "author": "Cytracon",
     "summary": "System optimizer for Omarchy (cleaner, updates, processes, security). Live snapshot, safe clean, and a launch into SysCare. If missing, the panel installs it.",
-    "repo_url": "https://github.com/cytracon/omarchy-syscare",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-bar-syscare",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.cytracon.syscare",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-syscare-card.webp",
     "image_hosted": false,
@@ -109301,23 +109324,23 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/omarchy-syscare.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-bar-syscare.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-06",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-syscare-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.cytracon.cctv-lite",
     "name": "CCTV Lite",
     "author": "Cytracon",
     "summary": "Live NVR camera grid for Omarchy (Hikvision-style RTSP). Shows camera count and layout, then opens CCTV Lite. If missing, the panel installs it. No camera credentials here.",
-    "repo_url": "https://github.com/cytracon/omarchy-cctv-lite",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-bar-cctv-lite",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.cytracon.cctv-lite",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-cctv-lite-card.webp",
     "image_hosted": false,
@@ -109334,16 +109357,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cctv-lite.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-bar-cctv-lite.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-06",
     "original_asset_url": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-cctv-lite-card.webp",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "first_seen_at": "2026-09-10",
     "status": "active",
-    "last_changed_at": "2026-09-10"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "digitaljohn.spond",
@@ -111371,7 +111394,7 @@
     "name": "Zoom Space",
     "author": "Cytracon",
     "summary": "Double-click a tiled window to toggle enlargement over its neighbours. Adjustable zoom percentage and per-workspace activation.",
-    "repo_url": "https://github.com/cytracon/omarchy-zoom-space",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-zoom-space",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=io.github.cytracon.zoom-space",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-zoom-space-card.webp",
     "image_hosted": false,
@@ -111390,14 +111413,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/omarchy-zoom-space.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-zoom-space.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-07",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.tonybeal40.fieldknown",
@@ -112477,7 +112501,7 @@
     "name": "Workspaces by monitor",
     "author": "Jordan Partridge",
     "summary": "Workspace numbers grouped by monitor. Brackets mark the workspace that screen is showing.",
-    "repo_url": "https://github.com/jordanpartridge/omarchy-workspaces",
+    "repo_url": "https://github.com/shadetheory/omarchy-workspaces",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=jordan.workspaces",
     "image": "https://plugins.omarchy.org/assets/img/plugins/15-jordanpartridge-omarchy-workspaces-card.webp",
     "image_hosted": false,
@@ -112496,15 +112520,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/jordanpartridge/omarchy-workspaces.git --enable"
+      "command": "omarchy plugin add https://github.com/shadetheory/omarchy-workspaces.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-08",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-15"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.cyprusad.vox-hal",
@@ -112996,7 +113020,7 @@
     "name": "Foot bookmarks",
     "author": "bbachmann",
     "summary": "Bookmark bar on foot windows. Groups, dropdowns, and fuzzel add/edit/delete. Config in ~/.config/foot/bookmarks.json.",
-    "repo_url": "https://github.com/cytracon/omarchy-foot-bookmarks",
+    "repo_url": "https://github.com/cytracon/omarchy-cytracon-foot-bookmarks",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=bbachmann.foot-bookmarks",
     "image": "https://plugins.omarchy.org/assets/img/plugins/8-cytracon-omarchy-foot-bookmarks-card.webp",
     "image_hosted": false,
@@ -113015,14 +113039,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/cytracon/omarchy-foot-bookmarks.git --enable"
+      "command": "omarchy plugin add https://github.com/cytracon/omarchy-cytracon-foot-bookmarks.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-08",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "harshith.dynamic-island",
@@ -113831,14 +113856,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/brdweb/omacalendar-widget.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-08",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "sam0110.oma-aux",
@@ -115156,7 +115183,7 @@
     "name": "DictDrawer",
     "author": "mbelli",
     "summary": "A sliding Voxtype and Handy history drawer with persistent local transcripts, full-history search, and one-click copy",
-    "repo_url": "https://github.com/BeerBelly69/omarchy-dictdrawer",
+    "repo_url": "https://github.com/mattbelli/omarchy-dictdrawer",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=dictdrawer",
     "image": "https://plugins.omarchy.org/assets/img/plugins/11-beerbelly69-omarchy-dictdrawer-card.webp",
     "image_hosted": false,
@@ -115175,14 +115202,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/BeerBelly69/omarchy-dictdrawer.git --enable"
+      "command": "omarchy plugin add https://github.com/mattbelli/omarchy-dictdrawer.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-08",
     "first_seen_at": "2026-09-10",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.majkelll.omarchy-remote-servers",
@@ -125522,14 +125550,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/chr0nzz/omarchy-alienware.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-18",
     "first_seen_at": "2026-09-19",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "wszaq.cursor-agent",
@@ -129648,7 +129678,7 @@
     "name": "App Grid",
     "author": "Matt Barr",
     "summary": "GNOME-style full-screen app grid: paged icons, search, favourites dash, folders, drag to reorder, and a workspace overview with live window previews. Opens with SUPER+ALT+SPACE or a 3-finger swipe up that follows your fingers.",
-    "repo_url": "https://github.com/matthewjaybarr-png/omarchy-app-grid",
+    "repo_url": "https://github.com/GrendelRTG/omarchy-app-grid",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=matthewjaybarr.app-grid",
     "image": "https://plugins.omarchy.org/assets/img/plugins/18-matthewjaybarr-png-omarchy-app-grid-card.webp",
     "image_hosted": false,
@@ -129667,15 +129697,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/matthewjaybarr-png/omarchy-app-grid.git --enable"
+      "command": "omarchy plugin add https://github.com/GrendelRTG/omarchy-app-grid.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-21",
     "first_seen_at": "2026-09-22",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-08"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "cylon58.paste-layer",
@@ -132830,14 +132860,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/07dcolem/omarchy-target-boot.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-22",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "jesusarchive.eyes",
@@ -138743,7 +138775,7 @@
     "name": "OmanewsNC",
     "author": "clartek",
     "summary": "Nextcloud News RSS reader for the Omarchy status bar. Direct browser login, sliding reader view, offline reading, live unread counter, and podcast player.",
-    "repo_url": "https://github.com/clartek/omanewsNC",
+    "repo_url": "https://github.com/ctrlaltjosh/omanewsNC",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=clartek.omanewsnc",
     "image": "https://plugins.omarchy.org/assets/img/plugins/7-clartek-omanewsnc-card.webp",
     "image_hosted": false,
@@ -138762,14 +138794,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/clartek/omanewsNC.git --enable"
+      "command": "omarchy plugin add https://github.com/ctrlaltjosh/omanewsNC.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-27",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "abs-player",
@@ -138985,14 +139018,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/Jeffe747/omarchy-cisco-vpn.git --enable"
+      "command": null,
+      "hint": "Manual setup required. Read the prerequisites on the marketplace listing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-09-27",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "woodenplastic.information-wallpaper-overlay",
@@ -143637,14 +143672,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/kamal-v8/flowfocus.git --enable"
+      "command": null,
+      "hint": "The marketplace reports a compatibility problem. Check the listing before installing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-02",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "gdeyoung.readyroom",
@@ -149689,7 +149726,7 @@
     "name": "YouTube Music Player",
     "author": "Dqckey",
     "summary": "A YouTube Music mini player for the Omarchy bar: song, progress, controls, queue, search, library, lyrics and more (via a small Chromium extension).",
-    "repo_url": "https://github.com/Dqckey/omarchy-ytmusic-player",
+    "repo_url": "https://github.com/DeclanJP/omarchy-ytmusic-player",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=dqckey.ytmusic-player",
     "image": "https://plugins.omarchy.org/assets/img/plugins/6-dqckey-omarchy-ytmusic-player-card.webp",
     "image_hosted": false,
@@ -149708,14 +149745,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/Dqckey/omarchy-ytmusic-player.git --enable"
+      "command": "omarchy plugin add https://github.com/DeclanJP/omarchy-ytmusic-player.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-07",
     "first_seen_at": "2026-10-08",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.alexwest1981.gameshelf",
@@ -153531,7 +153569,7 @@
     "name": "Media Strip",
     "author": "Felipe Oliboni",
     "summary": "Now-playing bar widget with album art and playback controls for Omarchy 4. Right-click for appearance options.",
-    "repo_url": "https://github.com/felipeoliboni/omarchy-plugin-media",
+    "repo_url": "https://github.com/f0liboni/omarchy-plugin-media",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=foliboni.media",
     "image": "https://plugins.omarchy.org/assets/img/plugins/13-felipeoliboni-omarchy-plugin-media-card.webp",
     "image_hosted": false,
@@ -153549,14 +153587,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/felipeoliboni/omarchy-plugin-media.git --enable"
+      "command": "omarchy plugin add https://github.com/f0liboni/omarchy-plugin-media.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-14",
     "first_seen_at": "2026-10-15",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "shpaq.omateamcal",
@@ -157459,7 +157498,7 @@
     "name": "Browser media idle protection",
     "author": "Desert-sabaku",
     "summary": "Inhibit screensaver and automatic lock during browser MPRIS playback.",
-    "repo_url": "https://github.com/Desert-sabaku/omarchy-browser-idle",
+    "repo_url": "https://github.com/OrzSabaku/omarchy-browser-idle",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=dotfiles.idle",
     "image": null,
     "image_hosted": false,
@@ -157478,14 +157517,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/Desert-sabaku/omarchy-browser-idle.git --enable"
+      "command": "omarchy plugin add https://github.com/OrzSabaku/omarchy-browser-idle.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-20",
     "first_seen_at": "2026-10-21",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "andean-bridge.quick-apps",
@@ -157656,7 +157696,7 @@
     "name": "Notification countdown",
     "author": "Desert-sabaku",
     "summary": "Expire critical notifications after 15 seconds and display a remaining-lifetime bar.",
-    "repo_url": "https://github.com/Desert-sabaku/omarchy-notification-countdown",
+    "repo_url": "https://github.com/OrzSabaku/omarchy-notification-countdown",
     "listing_url": "https://plugins.omarchy.org/plugin.html?id=dotfiles.notifications",
     "image": null,
     "image_hosted": false,
@@ -157674,14 +157714,15 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/Desert-sabaku/omarchy-notification-countdown.git --enable"
+      "command": "omarchy plugin add https://github.com/OrzSabaku/omarchy-notification-countdown.git --enable"
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-21",
     "first_seen_at": "2026-10-21",
-    "last_seen_at": "2026-10-29",
-    "status": "active"
+    "last_seen_at": "2026-12-31",
+    "status": "active",
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "io.github.akashanil-dev.present",
@@ -160189,15 +160230,16 @@
     "stars": 0,
     "install": {
       "type": "plugin-add",
-      "command": "omarchy plugin add https://github.com/jasonlnheath/mount-monitor.git --enable"
+      "command": null,
+      "hint": "The marketplace reports a compatibility problem. Check the listing before installing."
     },
     "warning": "Third-party plugins run unsandboxed. Review the repo before enabling.",
     "seen_on": "omarchy-plugins",
     "added_at": "2026-10-26",
     "first_seen_at": "2026-10-26",
-    "last_seen_at": "2026-10-29",
+    "last_seen_at": "2026-12-31",
     "status": "active",
-    "last_changed_at": "2026-10-29"
+    "last_changed_at": "2026-12-31"
   },
   {
     "id": "gnosis.tide",
