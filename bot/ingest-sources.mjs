@@ -29,6 +29,7 @@ import {
   uniqueSlug,
 } from './lib/util.mjs';
 import { paletteFrom, parseThemeColors } from './lib/colors.mjs';
+import { withdrawnInstall } from './lib/plugin-install.mjs';
 import { applyNew, applySeen, markMissing, recordSourceStatus } from './lib/reconcile.mjs';
 import { runStagedIngest, stampContentUpdate } from './lib/staging.mjs';
 
@@ -369,7 +370,7 @@ async function ingestPlugins(ctx) {
   const selected = onlyIds.size
     ? upstream.filter((p) => onlyIds.has(p.id))
     : flags.all
-      ? upstream.filter(installable)
+      ? upstream.filter((p) => installable(p) || (byId.has(p.id) && withdrawnInstall(p)))
       : upstream
           .filter((p) => p.sourceType === 'community' && p.installAvailable && p.installCommand)
           .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))
@@ -384,6 +385,18 @@ async function ingestPlugins(ctx) {
   const slugOwner = new Map(plugins.map((p) => [slugify(p.id), p.id]));
 
   for (const plugin of selected) {
+    // An existing entry can stay in the catalog but lose its executable command.
+    // Keep the page and its history. Do not create new manual-only entries.
+    const withdrawn = withdrawnInstall(plugin);
+    if (withdrawn) {
+      const existing = byId.get(plugin.id);
+      if (existing && !existing.first_party) {
+        Object.assign(existing, applySeen(existing, { install: withdrawn }, day));
+        seenIds.add(existing.id);
+        updated++;
+      }
+      continue;
+    }
     const record = toPluginRecord(plugin);
     if (!record) continue;
     const owner = slugOwner.get(slugify(record.id));

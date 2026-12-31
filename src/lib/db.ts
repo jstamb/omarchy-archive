@@ -29,6 +29,11 @@ async function byIds<T>(db: D1Database, table: string, ids: string[]): Promise<M
   return out;
 }
 
+export async function feedPosts(db: D1Database, ids: string[]) {
+  const rows = await byIds<Post>(db, 'posts', ids);
+  return ids.map(id => rows.get(id)).filter((post): post is Post => post !== undefined);
+}
+
 export async function getPost(db: D1Database, id: string) {
   const row = await db.prepare('SELECT doc FROM posts WHERE id = ?').bind(id).first<{ doc: string }>();
   return row ? (JSON.parse(row.doc) as Post) : null;

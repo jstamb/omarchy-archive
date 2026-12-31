@@ -1,65 +1,32 @@
 ---
-import Card from '../../components/Card.astro';
-import Gallery from '../../components/Gallery.astro';
+import PagedPosts from '../../components/PagedPosts.astro';
 import Base from '../../layouts/Base.astro';
-import { byNewest, hostOf, posts, sources, tagFacets, valueFacets } from '../../lib/content';
-
-/**
- * Everything that isn't a desk: guides, tools, write-ups, discussions, docs.
- * These records already existed — they were only reachable by filtering the
- * feed, which is no way to find the manual.
- */
-const items = byNewest(posts.filter((post) => post.kind !== 'setup'));
-
-const groups = [
-  {
-    id: 'kind',
-    label: 'Kind',
-    options: valueFacets(items, (post) => post.kind),
-  },
-  {
-    id: 'platform',
-    label: 'Where',
-    options: valueFacets(items, (post) => post.source_platform),
-  },
-  {
-    id: 'tag',
-    label: 'Topic',
-    options: tagFacets(items, 2),
-  },
-];
-
-// The directories live on /sources/; this is a pointer, not a duplicate.
+import { browse } from '../../lib/browse';
+import { hostOf } from '../../lib/format';
+import { sources } from '../../lib/summary';
 const directories = sources.filter((source) => !source.official).slice(0, 4);
----
 
+export const prerender = false;
+const result = await browse('/resources/', Astro.url, Astro.locals, Astro.response.headers);
+if (result instanceof Response) return result;
+const { view, items, suffix } = result;
+---
 <Base
-  path="/resources/"
-  title="Resources"
+  path={view.canonical}
+  title={'Resources' + suffix}
   description="Guides, tools, write-ups and discussions from the Omarchy community — the manual, the cheat sheet, the migration posts, and the software people built around it."
   indexable={false}
 >
   <div class="pagehead">
-    <h1>Resources</h1>
+    <h1>Resources{suffix}</h1>
     <p class="pagehead__lede">
       The things that aren't desks. Documentation, guides, tools people built,
       reviews, and the threads worth reading. Everything links out to the
       original — this is an index, not a copy.
     </p>
-    <p class="pagehead__meta">{items.length} resources</p>
   </div>
 
-  <Gallery
-    groups={groups}
-    total={items.length}
-    defaultSort="newest"
-    sorts={[
-      { value: 'newest', label: 'newest' },
-      { value: 'name', label: 'a→z' },
-    ]}
-  >
-    {items.map((post, index) => <Card type="post" item={post} tagBase="/resources/" eager={index < 4} />)}
-  </Gallery>
+  <PagedPosts view={view} items={items} />
 
   <section class="section" data-pagefind-ignore="all">
     <div class="section__head">

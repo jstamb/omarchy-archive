@@ -3,15 +3,22 @@
  *
  * The table is fully server-rendered: every plugin is one row, so find-in-page
  * and the no-JS view both see the whole catalogue. This only layers a
- * searchable, shareable filter on top. Like the gallery, it reads each row's
- * facets from `data-*` attributes and only flips `hidden` — it never rewrites
+ * searchable, shareable filter on top. Cache visible cells and the hidden
+ * plugin identifiers once, then only flip `hidden`. Filtering never rewrites
  * a row, so the server order and every visible fact stay intact.
  */
 
 export {}; // Astro imports this as a module; without an export TS scopes its declarations globally and they collide across scripts.
 interface Index {
   root: HTMLElement;
-  rows: HTMLElement[];
+  rows: {
+    row: HTMLTableRowElement;
+    search: string;
+    origin: string;
+    category: string;
+    kinds: string[];
+    author: string;
+  }[];
   q: HTMLInputElement | null;
   origin: HTMLSelectElement | null;
   category: HTMLSelectElement | null;
@@ -29,7 +36,16 @@ type Param = (typeof PARAMS)[number];
 type State = Record<Param, string>;
 
 function collect(root: HTMLElement): Index {
-  const rows = [...root.querySelectorAll<HTMLElement>('[data-plugin-row]')];
+  const rows = [...root.querySelectorAll<HTMLTableRowElement>('[data-plugin-row]')].map(row => {
+    const name = row.cells[0].querySelector('a')?.textContent ?? '';
+    const credit = row.cells[1].textContent?.trim() ?? '';
+    const author = credit === '—' ? '' : credit.toLowerCase();
+    const category = row.cells[2].textContent?.trim() ?? '';
+    const kinds = row.dataset.kinds ?? '';
+    const origin = row.hasAttribute('data-bundled') ? 'first-party' : 'third-party';
+    const search = [name, author, category, kinds, row.dataset.id].filter(Boolean).join(' ').toLowerCase();
+    return { row, search, origin, category, kinds: kinds.split(' '), author };
+  });
   return {
     root,
     rows,
@@ -95,14 +111,14 @@ function apply(index: Index, state: State): number {
   const author = state.author.toLowerCase();
 
   let visible = 0;
-  for (const row of index.rows) {
+  for (const item of index.rows) {
     const show =
-      (!q || (row.dataset.search ?? '').includes(q)) &&
-      (!state.origin || row.dataset.origin === state.origin) &&
-      (!state.category || row.dataset.category === state.category) &&
-      (!state.kind || (row.dataset.kinds ?? '').split(' ').includes(state.kind)) &&
-      (!author || (row.dataset.author ?? '').toLowerCase() === author);
-    row.hidden = !show;
+      (!q || item.search.includes(q)) &&
+      (!state.origin || item.origin === state.origin) &&
+      (!state.category || item.category === state.category) &&
+      (!state.kind || item.kinds.includes(state.kind)) &&
+      (!author || item.author === author);
+    item.row.hidden = !show;
     if (show) visible++;
   }
 

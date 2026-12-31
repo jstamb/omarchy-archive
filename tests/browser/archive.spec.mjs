@@ -349,3 +349,34 @@ test('/feed and /feed/ permanently redirect to /feed.xml', async ({ request }) =
   const feed = await request.get('/feed.xml');
   expect(feed.status()).toBe(200);
 });
+
+test('community feed filters all pages and resets the page when changing facets', async ({ page }) => {
+  await page.goto('/posts/?page=2');
+  await expect(page.locator('a[rel=prev]')).toHaveAttribute('href', '/posts/');
+  const chip = page.locator('[data-facet=kind][data-value=setup]');
+  await chip.click();
+  await expect(page).toHaveURL(/\/posts\/\?kind=setup#feed$/);
+  await expect(chip).toHaveAttribute('aria-pressed', 'true');
+  await page.locator('a[rel=next]').click();
+  await expect(page).toHaveURL(/kind=setup&page=2$/);
+  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', 'https://omarchyarchive.com/posts/');
+  await expect(page.locator('[data-card]:not([data-facet-kind="setup"])')).toHaveCount(0);
+  await page.locator('[data-post-filters] a.filters__reset').click();
+  await expect(page).toHaveURL(/\/posts\/#feed$/);
+  await expect(page.locator('a[rel=next]')).toHaveAttribute('href', '/posts/?page=2');
+});
+
+test('mobile feed directories have usable filters and linked pages without horizontal overflow', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  for (const route of ['/posts/', '/resources/', '/hardware/', '/setups/']) {
+    const response = await page.goto(route);
+    expect(response.status()).toBe(200);
+    expect((await response.body()).byteLength).toBeLessThan(1_500_000);
+    const first = page.locator('[data-card]').first();
+    await expect(first).toBeVisible();
+    await expect(page.locator('a[rel=next]')).toHaveAttribute('href', route + '?page=2');
+    await page.locator('[data-post-filters] summary').click();
+    await expect(page.locator('#post-tag')).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  }
+});

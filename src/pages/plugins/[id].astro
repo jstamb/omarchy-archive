@@ -1,4 +1,5 @@
 ---
+import ArchiveNote from '../../components/ArchiveNote.astro';
 import ArchiveActions from '../../components/ArchiveActions.astro';
 import Card from '../../components/Card.astro';
 import CommandBox from '../../components/CommandBox.astro';
@@ -172,6 +173,7 @@ cacheHeaders(Astro.response.headers, [
     </aside>
 
     <div class="detail__body">
+      <ArchiveNote path={`/plugins/${pluginSlug(plugin.id)}/`} />
       <section class="section">
         <div class="section__head">
           <h2>Install</h2>
@@ -183,6 +185,7 @@ cacheHeaders(Astro.response.headers, [
         }
         <CommandBox
           install={plugin.install}
+          menuPath={plugin.install.command ? undefined : null}
           fallbackUrl={plugin.listing_url}
           fallbackLabel="Open the marketplace listing"
         />

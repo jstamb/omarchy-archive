@@ -1,8 +1,8 @@
 import type { APIRoute } from 'astro';
 import { cacheHeaders, env } from '../lib/db';
-import { SITEMAP_CHUNK, esc, xml } from '../lib/sitemap';
+import { SITEMAP_CHUNK, esc, urlset, xml } from '../lib/sitemap';
 import { creatorSlugs, meta } from '../lib/summary';
-import { urlset } from '../lib/sitemap';
+import { noteFor, reviewedOn } from '../lib/archive-notes';
 
 // Sitemap index plus its children. Children are chunked (5,000 URLs each) so no
 // single response grows with the archive:
@@ -48,17 +48,18 @@ async function child(part: string, locals: App.Locals) {
     const page = Number(m[2]);
     const { DB } = env(locals);
     const offset = (page - 1) * SITEMAP_CHUNK;
-    if (m[1] === 'posts') {
-      const { results } = await DB.prepare('SELECT id, added_at FROM posts ORDER BY id LIMIT ? OFFSET ?')
-        .bind(SITEMAP_CHUNK, offset)
-        .all<{ id: string; added_at: string }>();
-      entries = results.map((r: { id: string; added_at: string }) => ({ path: `/posts/${r.id}/`, lastmod: r.added_at, priority: '0.7' }));
-    } else {
-      const { results } = await DB.prepare('SELECT slug, added_at FROM plugins ORDER BY id LIMIT ? OFFSET ?')
-        .bind(SITEMAP_CHUNK, offset)
-        .all<{ slug: string; added_at: string }>();
-      entries = results.map((r: { slug: string; added_at: string }) => ({ path: `/plugins/${r.slug}/`, lastmod: r.added_at, priority: '0.6' }));
-    }
+    // Archive arrival and routine catalog refreshes are not editorial changes.
+    // Omit optional lastmod where there is no independently known update.
+    const posts = m[1] === 'posts';
+    const { results } = await DB.prepare(posts
+      ? 'SELECT id AS slug FROM posts ORDER BY id LIMIT ? OFFSET ?'
+      : 'SELECT slug FROM plugins ORDER BY id LIMIT ? OFFSET ?')
+      .bind(SITEMAP_CHUNK, offset)
+      .all<{ slug: string }>();
+    entries = results.map(({ slug }) => {
+      const path = `/${m[1]}/${slug}/`;
+      return { path, lastmod: noteFor(path) ? reviewedOn : undefined, priority: posts ? '0.7' : '0.6' };
+    });
     if (!entries.length && page > 1) return new Response('Not found', { status: 404 });
   }
   const res = xml(urlset(meta.site_url, entries));

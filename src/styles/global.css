@@ -1893,6 +1893,14 @@ a.tag:hover {
   .masthead__inner {
     gap: 0.6rem;
   }
+  /* Keep the last-indexed time in the viewport even at 320px. */
+  .brand-cluster {
+    flex: 1 1 calc(100% - 4rem);
+    gap: 0.25rem;
+  }
+  .index-live {
+    white-space: normal;
+  }
   /* The standalone GitHub link is the only thing forcing a second row, and it
      is also in the footer. */
   .masthead__inner > .masthead__link {

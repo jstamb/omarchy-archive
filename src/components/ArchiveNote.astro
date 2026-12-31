@@ -1,0 +1,22 @@
+---
+import { noteFor, reviewedOn } from '../lib/archive-notes';
+import { formatDate } from '../lib/format';
+interface Props { path: string }
+const note = noteFor(Astro.props.path);
+---
+{note && (
+  <section class="section" data-archive-note>
+    <div class="section__head"><h2>{note.heading}</h2></div>
+    <div class="prose">
+      <p>{note.intro}</p>
+      <ol>{note.steps.map((step) => <li>{step}</li>)}</ol>
+      <p>{note.limit}</p>
+      <p class="pagehead__meta">
+        Archive notes · <time datetime={reviewedOn}>{formatDate(reviewedOn)}</time>
+        <br />
+        <a href={note.source} rel="noopener">{note.sourceLabel}</a> ·
+        <a href={note.docs} rel="noopener">{note.docsLabel}</a>
+      </p>
+    </div>
+  </section>
+)}

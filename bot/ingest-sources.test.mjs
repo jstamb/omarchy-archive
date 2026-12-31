@@ -57,11 +57,11 @@ async function withCatalog(payload, run) {
   }
 }
 
-function runIngest(base, catalogUrl) {
+function runIngest(base, catalogUrl, ...args) {
   // Async spawn, not spawnSync: the local catalog server runs in THIS process,
   // so blocking the event loop would deadlock the child waiting on its response.
   return new Promise((resolve, reject) => {
-    const child = spawn(process.execPath, [SCRIPT, 'plugins'], {
+    const child = spawn(process.execPath, [SCRIPT, 'plugins', ...args], {
       cwd: ROOT,
       env: {
         ...process.env,
@@ -101,6 +101,25 @@ const NEW_PLUGIN = {
 };
 
 describe('ingest-sources.mjs (fail-closed, real subprocess + local catalog)', () => {
+  it('retires a withdrawn command without deleting the page or adding a manual-only listing', async () => {
+    const base = makeBase();
+    const before = plugins(base);
+    const previous = before.find((p) => !p.first_party && p.install.command && p.status === 'active');
+    const manual = { ...NEW_PLUGIN, installAvailable: false, installCommand: '', status: 'Manual setup' };
+    const result = await withCatalog({ plugins: [{ ...manual, id: previous.id }, manual] }, (url) =>
+      runIngest(base, url, '--id', previous.id, '--id', manual.id));
+    assert.equal(result.status, 0, result.stdout + result.stderr);
+    const after = plugins(base);
+    assert.equal(after.length, before.length);
+    const item = after.find((p) => p.id === previous.id);
+    assert.equal(item.install.command, null);
+    assert.match(item.install.hint, /Manual setup/);
+    assert.equal(item.status, 'active');
+    assert.equal(item.added_at, previous.added_at);
+    assert.equal(item.listing_url, previous.listing_url);
+    assert.ok(!after.some((p) => p.id === manual.id));
+  });
+
   it(
     'publishes a valid new plugin and keeps every existing record',
     { skip: HAS_PRESERVATION ? false : 'bot/lib/preservation.mjs not present yet' },

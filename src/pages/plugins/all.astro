@@ -5,9 +5,7 @@ import { counts, pluginSlug, plugins } from '../../lib/content';
 /**
  * The complete catalogue, as a table rather than a gallery.
  *
- * /plugins/ renders cards, which is 1.3KB of HTML each — fine for a few
- * hundred, 2.8MB for all of them. A row is a tenth of that, so the whole
- * archive fits in a page you can actually load on a phone. Every plugin is
+ * Keep rows small and use the visible cells to filter. Every plugin is
  * server-rendered, so find-in-page and the no-JS view see the whole catalogue;
  * the filter below is an enhancement that only hides rows it doesn't rewrite.
  */
@@ -38,13 +36,6 @@ const authors = [
   ...new Set(plugins.map((plugin) => plugin.author).filter((name): name is string => Boolean(name))),
 ].sort((a, b) => a.localeCompare(b));
 
-/** Everything the row filter searches on, resolved once at build. */
-function searchText(plugin: (typeof plugins)[number], category: string) {
-  return [plugin.name, plugin.author, category, plugin.kinds.join(' '), plugin.id]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
-}
 ---
 
 <Base
@@ -131,16 +122,13 @@ function searchText(plugin: (typeof plugins)[number], category: string) {
         <tbody>
           {
             all.map((plugin) => {
-              const origin = plugin.first_party ? 'first-party' : 'third-party';
               const category = plugin.category ?? CATEGORY_FALLBACK;
               return (
                 <tr
                   data-plugin-row
-                  data-origin={origin}
-                  data-category={category}
+                  data-bundled={plugin.first_party || undefined}
                   data-kinds={plugin.kinds.join(' ')}
-                  data-author={plugin.author ?? ''}
-                  data-search={searchText(plugin, category)}
+                  data-id={plugin.id}
                 >
                   <td>
                     <a href={`/plugins/${pluginSlug(plugin.id)}/`}>{plugin.name}</a>
@@ -164,7 +152,9 @@ function searchText(plugin: (typeof plugins)[number], category: string) {
   </div>
 </Base>
 
-<style>
+<!-- These selectors are local to the plugin index. Avoid a repeated scope
+     attribute on every cell of the complete, searchable catalogue. -->
+<style is:global>
   /* Feature-scoped styles for the index filter. The table itself keeps the
      shared `.index` styling; only the controls, status and scroll shell are
      new here. */
@@ -240,7 +230,7 @@ function searchText(plugin: (typeof plugins)[number], category: string) {
   }
   /* Rows the filter drops leave layout entirely, so the count and the table
      agree and find-in-page skips them. */
-  .index tbody tr[hidden] {
+  [data-plugin-index] .index tbody tr[hidden] {
     display: none;
   }
 </style>

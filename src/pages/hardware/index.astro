@@ -1,45 +1,35 @@
 ---
-import Card from '../../components/Card.astro';
+import PagedPosts from '../../components/PagedPosts.astro';
 import Base from '../../layouts/Base.astro';
-import { posts } from '../../lib/content';
+import { browse } from '../../lib/browse';
 
-const hardware = posts.filter((post) => post.form_factor || post.device || post.kind === 'hardware');
-const byFactor = new Map<string, typeof hardware>();
-for (const post of hardware) {
-  const key = post.form_factor || 'unspecified';
-  const list = byFactor.get(key) ?? [];
-  list.push(post);
-  byFactor.set(key, list);
-}
-const groups = [...byFactor.entries()].sort(([a], [b]) => a.localeCompare(b));
+export const prerender = false;
+const result = await browse('/hardware/', Astro.url, Astro.locals, Astro.response.headers);
+if (result instanceof Response) return result;
+const { view, items, suffix } = result;
+const factors: { value: string; count: number }[] = view.counts['form-factor'];
 ---
-
 <Base
-  path="/hardware/"
-  title="Hardware"
+  path={view.canonical}
+  title={'Hardware' + suffix}
   description="Desks and machines in the archive, grouped by the form factor the post named."
+  indexable={false}
 >
   <div class="pagehead">
-    <h1>Hardware</h1>
+    <h1>Hardware{suffix}</h1>
     <p class="pagehead__lede">
-      Only posts that name a device or form factor. Nothing here is inferred from a photo.
+      Browse desktop, laptop and handheld posts by form factor. Unspecified means the
+      post names a device or discusses hardware without identifying a form factor.
     </p>
+    <nav aria-label="Hardware by form factor" class="hardware-factors">
+      {factors.map(({value, count}) =>
+        <a href={'/hardware/?form-factor=' + encodeURIComponent(value) + '#feed'}>{value} ({count})</a>
+      )}
+    </nav>
   </div>
 
-  {
-    groups.map(([factor, items]) => (
-      <section class="section">
-        <div class="section__head">
-          <h2>
-            {factor} <span class="section__count">{items.length}</span>
-          </h2>
-        </div>
-        <div class="grid">
-          {items.map((post) => (
-            <Card type="post" item={post} />
-          ))}
-        </div>
-      </section>
-    ))
-  }
+  <PagedPosts view={view} items={items} />
 </Base>
+<style>
+  .hardware-factors { display: flex; gap: 0.5rem 1rem; flex-wrap: wrap; margin-top: 1rem; }
+</style>

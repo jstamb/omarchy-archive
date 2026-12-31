@@ -1,0 +1,44 @@
+---
+import Card from './Card.astro';
+import FeedFilters from './FeedFilters.astro';
+import type { Post } from '../lib/content';
+import type { feedPage } from '../lib/post-feed.mjs';
+
+interface Props {
+  view: NonNullable<ReturnType<typeof feedPage>>;
+  items: Post[];
+}
+
+const { view, items } = Astro.props;
+const { page, pages, href, path } = view;
+const nearby = [...new Set([1, page - 2, page - 1, page, page + 1, page + 2, pages])].filter(n => n > 0 && n <= pages);
+---
+  <div id="feed" data-posts-feed={path === '/posts/' ? '' : undefined}>
+    <FeedFilters path={path} counts={view.counts} filters={view.filters} total={view.total} />
+    {items.length > 0 ? (
+      <div class:list={['grid', { 'grid--wide': path === '/setups/' }]}>
+        {items.map((post, index) => <Card type="post" item={post} tagBase={path} eager={index < 4} />)}
+      </div>
+    ) : <p class="empty">No posts match these filters. <a href={path}>Clear filters</a></p>}
+    {pages > 1 && (
+      <nav aria-label="Browse pages" class="feed-pages">
+        {page > 1 && <a rel="prev" href={href(page - 1)}>← Previous</a>}
+        {nearby.map((n, i) => (
+          <>
+            {i > 0 && n - nearby[i - 1] > 1 && <span aria-hidden="true">…</span>}
+            {n === page
+              ? <strong aria-current="page">{n}</strong>
+              : <a href={href(n)} aria-label={`Page ${n}`}>{n}</a>}
+          </>
+        ))}
+        {page < pages && <a rel="next" href={href(page + 1)}>Next →</a>}
+      </nav>
+    )}
+  </div>
+<style>
+  #feed { scroll-margin-top: 5rem; }
+  @media (max-width: 760px) { #feed { scroll-margin-top: 10rem; } }
+  .feed-pages { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.35rem; margin-top: 2rem; }
+  .feed-pages a, .feed-pages strong { padding: 0.65rem; text-align: center; }
+  .feed-pages strong { background: var(--bg-raised); border: 1px solid var(--line-soft); }
+</style>

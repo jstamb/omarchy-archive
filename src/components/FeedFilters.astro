@@ -1,0 +1,116 @@
+---
+interface Props {
+  path: string;
+  filters: URLSearchParams;
+  total: number;
+  counts: Record<string, {value: string; count: number}[]>;
+}
+const { filters, total, path, counts } = Astro.props;
+const labels: Record<string, string> = { kind: 'Kind', platform: 'Source', 'form-factor': 'Form factor', tag: 'Tags' };
+const tags = counts.tag;
+const groups = Object.entries(counts).map(([key, options]) => ({
+  key, label: labels[key],
+  items: key === 'tag' ? options.filter(({value}, i) => i < 10 || filters.has('tag', value)) : options,
+}));
+const target = path + '#feed';
+const sorts = [['newest','indexed'], ['posted','posted'], ['featured','featured'], ['name','a→z']];
+const active = [...filters.entries()];
+const sort = filters.get('sort') ?? 'newest';
+const otherTags = tags.filter(t => t.count >= 2 && !filters.has('tag', t.value));
+---
+
+<section class="filters" data-post-filters data-results={total} aria-label="Filter posts">
+  <div class="filters__row">
+    <span data-gallery-count>{total.toLocaleString('en-US')} {total === 1 ? 'post' : 'posts'}</span>
+    {active.length > 0 && <a class="filters__reset" href={target}>Clear filters</a>}
+  </div>
+  <details>
+    <summary>Filters and sorting{active.length ? ' (' + active.length + ')' : ''}</summary>
+    <div class="feed-options">
+      {groups.map(group => (
+        <div class="filters__row">
+          <span class="filters__label">{group.label}</span>
+          {group.items.map(({value, count}) => {
+            const pressed = filters.has(group.key, value);
+            return (
+              <form method="get" action={target}>
+                {active.filter(([key, item]) => key !== group.key || item !== value).map(([key, item]) =>
+                  <input type="hidden" name={key} value={item} />
+                )}
+                <button class="chip" type="submit" name={pressed ? undefined : group.key} value={value}
+                  data-facet={group.key} data-value={value} aria-pressed={pressed}>
+                  {value.replaceAll('-', ' ')} <span class="chip__count">{count}</span>
+                </button>
+              </form>
+            );
+          })}
+        </div>
+      ))}
+      <form class="filters__row" method="get" action={target}>
+        <label class="filters__label" for="post-tag">More tags</label>
+        {active.map(([key, value]) => <input type="hidden" name={key} value={value} />)}
+        <select name="tag" id="post-tag" required>
+          <option value="">Choose a tag</option>
+          {otherTags.map(({value, count}) => <option value={value}>{value} ({count})</option>)}
+        </select>
+        <button class="chip" type="submit">Add tag</button>
+      </form>
+      <form class="filters__row" method="get" action={target}>
+        <span class="filters__label">Sort</span>
+        {active.filter(([key]) => key !== 'sort').map(([key, value]) => <input type="hidden" name={key} value={value} />)}
+        {sorts.map(([value, label]) =>
+          <button class="chip" type="submit" name={value === 'newest' ? undefined : 'sort'} value={value}
+            data-sort={value} aria-pressed={sort === value}>{label}</button>
+        )}
+      </form>
+    </div>
+  </details>
+</section>
+
+<style>
+  summary { cursor: pointer; color: var(--link); padding-block: 0.4rem; }
+  .feed-options { display: grid; gap: 0.85rem; margin-top: 0.6rem; grid-template-columns: minmax(0, 1fr); }
+  .filters { grid-template-columns: minmax(0, 1fr); }
+  select {
+    min-width: 0;
+    max-width: min(23rem, 100%);
+    color: var(--ink);
+    background: var(--bg-raised);
+    font: inherit;
+    padding: 0.35rem;
+    border: 1px solid var(--line-soft);
+  }
+  .filters__row form { max-width: 100%; }
+  .chip { overflow-wrap: anywhere; }
+</style>
+
+<script>
+  import { track } from '../scripts/analytics';
+  // Count a filter once it has returned results, never on an ordinary deep link.
+  const panel = document.querySelector<HTMLElement>('[data-post-filters]');
+  if (panel) {
+    const details = panel.querySelector('details');
+    if (details && window.matchMedia('(min-width: 761px)').matches) details.open = true;
+    const key = 'pending-post-filter:' + location.pathname;
+    try {
+      const pending = sessionStorage.getItem(key);
+      if (pending) {
+        sessionStorage.removeItem(key);
+        const { facet, value } = JSON.parse(pending);
+        if (new URLSearchParams(location.search).has(facet, value)) {
+          track('filter', { facet, value, results: Number(panel.dataset.results) });
+        }
+      }
+    } catch { /* Storage can be unavailable. Native forms still work. */ }
+    panel.querySelectorAll('form').forEach((form) => {
+      form.addEventListener('submit', (event) => {
+        const button = event.submitter as HTMLButtonElement | null;
+        const control = form.querySelector('select') ?? button;
+        if (!control?.name || control.name === 'sort') return;
+        try {
+          sessionStorage.setItem(key, JSON.stringify({ facet: control.name, value: control.value }));
+        } catch { /* Optional analytics only. */ }
+      });
+    });
+  }
+</script>

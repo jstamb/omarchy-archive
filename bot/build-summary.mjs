@@ -7,6 +7,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { creatorSlugMap } from './lib/creators.mjs';
+import { buildPostFeed } from '../src/lib/post-feed.mjs';
 import { buildPostLinks } from './lib/post-links.mjs';
 
 export function buildSummary(root) {
@@ -38,6 +39,7 @@ export function buildSummary(root) {
     latestRelease: timeline[0] ? { version: timeline[0].version, date: timeline[0].date } : null,
     creatorSlugs: creatorSlugMap({ themes, plugins, posts }),
     postLinks: buildPostLinks(posts),
+    postFeed: buildPostFeed(posts),
   };
 }
 
@@ -54,7 +56,8 @@ function writeIfChanged(out, value) {
 export function writeSummary(root) {
   const dir = join(root, 'src', 'generated');
   mkdirSync(dir, { recursive: true });
-  const { postLinks, ...summary } = buildSummary(root);
+  const { postLinks, postFeed, ...summary } = buildSummary(root);
+  writeIfChanged(join(dir, 'post-feed.json'), postFeed);
   writeIfChanged(join(dir, 'post-links.json'), postLinks);
   return writeIfChanged(join(dir, 'summary.json'), summary);
 }

@@ -28,18 +28,19 @@ const groups = [
 <Base
   path="/plugins/"
   title="Plugins"
-  description={`The ${counts.plugins} plugins in the Omarchy marketplace, with the install command from the official catalog. Browse the most-starred, or open the complete index.`}
+  description={`Explore ${counts.plugins} archived Omarchy plugin listings. Compare built-in tools with third-party plugins and check their sources and installation requirements.`}
   indexable={false}
 >
   <div class="pagehead">
     <h1>Plugins</h1>
     <p class="pagehead__lede">
-      Every installable plugin in the marketplace is in this archive —
-      <strong>{counts.plugins}</strong> of them, each with its own page and the
-      install command copied straight from the official
-      <a href="https://plugins.omarchy.org/" rel="noopener">catalog</a>. This page
-      shows the {items.length} worth browsing: everything Omarchy ships, then the
-      community by stars.
+      Browse {items.length} picks by origin. Check the
+      <a href="https://plugins.omarchy.org/" rel="noopener">marketplace</a> for current availability.
+    </p>
+    <p>
+      <a href="/plugins/kokd-remote-desktop/">Remote Desktop</a> shares a running display.
+      <a href="/plugins/io-github-ilyazar-syncthing/">Syncthing</a> copies files between devices
+      for offline use.
     </p>
     <p class="actions">
       <a class="btn btn--primary" href="/plugins/all/">

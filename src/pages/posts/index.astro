@@ -1,59 +1,33 @@
 ---
-import Card from '../../components/Card.astro';
-import Gallery from '../../components/Gallery.astro';
-import Search from '../../components/Search.astro';
+import PagedPosts from '../../components/PagedPosts.astro';
 import Base from '../../layouts/Base.astro';
-import { byNewest, posts, tagFacets, valueFacets } from '../../lib/content';
+import { browse } from '../../lib/browse';
+import Search from '../../components/Search.astro';
 
-const items = byNewest(posts);
-
-const groups = [
-  {
-    id: 'kind',
-    label: 'Kind',
-    options: valueFacets(items, (post) => post.kind),
-  },
-  {
-    id: 'platform',
-    label: 'Source',
-    options: valueFacets(items, (post) => post.source_platform),
-  },
-  {
-    id: 'tag',
-    label: 'Tags',
-    options: tagFacets(items, 2),
-  },
-];
+export const prerender = false;
+const result = await browse('/posts/', Astro.url, Astro.locals, Astro.response.headers);
+if (result instanceof Response) return result;
+const { view, items, suffix } = result;
 ---
-
 <Base
-  path="/posts/"
-  title="Feed"
-  description="Every community post we index: desks, themes, plugins, guides, and ideas — newest first."
+  path={view.canonical}
+  title={'Omarchy community posts and setups' + suffix}
+  description="Browse Omarchy desktop setups, hardware, themes and plugins by source or tag. Each post links back to its creator."
   indexable={false}
 >
   <div class="pagehead">
-    <h1>Feed</h1>
+    <h1>Community feed{suffix}</h1>
     <p class="pagehead__lede">
-      Everything we index from the community, newest we added first. Posts link straight back to
-      the original — nothing is embedded or re-hosted without saying so. Cards added since your
-      last visit are marked new.
+      Newest additions first. Sort by <strong>posted</strong> for the original timeline, or filter by source and tag.
     </p>
-    <Search note="Search the whole index." />
+    {view.page === 1 && !view.filters.size && <p>
+      Compare
+      <a href="/posts/simonschubert-omalauncher-android/">running apps on Android</a> with
+      <a href="/posts/seekinggradient-omarchy-ipad/">accessing a desktop on iPad</a>,
+      or browse <a href="/hardware/">hardware by device</a>.
+    </p>}
+    <Search placeholder="Search the archive…" note="Search the whole index." />
   </div>
 
-  <div data-posts-feed>
-    <Gallery
-      groups={groups}
-      total={items.length}
-      sorts={[
-        { value: 'newest', label: 'indexed' },
-        { value: 'posted', label: 'posted' },
-        { value: 'featured', label: 'featured' },
-        { value: 'name', label: 'a→z' },
-      ]}
-    >
-      {items.map((post, index) => <Card type="post" item={post} eager={index < 4} />)}
-    </Gallery>
-  </div>
+  <PagedPosts view={view} items={items} />
 </Base>

@@ -1,4 +1,5 @@
 ---
+import ArchiveNote from '../../components/ArchiveNote.astro';
 import ArchiveActions from '../../components/ArchiveActions.astro';
 import Card from '../../components/Card.astro';
 import Lightbox from '../../components/Lightbox.astro';
@@ -202,6 +203,7 @@ const searchType = post.kind === 'setup' ? 'setup' : post.kind === 'idea' ? 'gui
     </aside>
 
     <div class="detail__body">
+      <ArchiveNote path={`/posts/${post.id}/`} />
       {
         relatedThemes.length > 0 && (
           <section class="section">
